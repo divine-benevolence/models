@@ -1,47 +1,25 @@
-title: "Model Architectures — A Visual History"
-description: "Comprehensive documentation of LLM architecture evolution across generations"
+title: "Models, in kit form"
+description: "58 open models taken apart and weighed: Llama, Qwen, Gemma, DeepSeek, Mistral, GLM, Kimi and more. How attention, experts and vision parts work, what changed from GPT-2 to Qwen4, with live labs and dated sources."
 baseurl: "/models"
 url: "https://divine-benevolence.github.io"
-
+repo: "https://github.com/divine-benevolence/models"
+edition: "December 2026"
 markdown: kramdown
 highlighter: rouge
-
 kramdown:
   input: GFM
   hard_wrap: false
-  syntax_highlighter: rouge
-  syntax_highlighter_opts:
-    css_class: "highlight"
-    span:
-      line_numbers: false
-    block:
-      line_numbers: false
-
 plugins:
   - jekyll-sitemap
   - jekyll-relative-links
-
 relative_links:
   enabled: true
-  collections: false
-
 include:
   - README.md
-
-navigation:
-  - title: "Home"
-    url: "/"
-  - title: "01 — Qwen"
-    url: "/01_Qwen"
-  - title: "02 — Llama"
-    url: "/02_Llama"
-  - title: "04 — Gemma"
-    url: "/04_Gemma"
-  - title: "07 — Alpamayo"
-    url: "/07_Alpamayo"
-
-defaults:
-  - scope:
-      path: ""
-    values:
-      layout: "default"
+exclude:
+  - tools/
+  - vendor/
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - CLAUDE.md

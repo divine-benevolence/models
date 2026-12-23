@@ -1,0 +1,14 @@
+short: Models
+brand: Models, in kit form
+key: mod
+default_theme: day
+themes: [[day, Styrene], [sepia, Sepia], [night, Night], [signature, Black box], [blueprint, Blueprint], [phosphor, Phosphor], [amber, Amber], [neon, Neon]]
+fonts: "https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:ital,wght@0,500..900;1,700..900&family=Sofia+Sans:ital,wght@0,400..800;1,400..700&family=Sofia+Sans+Condensed:wght@500..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..700&family=Sometype+Mono:wght@400..700&display=swap"
+prose_a: Sans
+prose_b: Serif
+prev: Previous step
+next: Next step
+ten_title: Told to a ten-year-old
+search_hint: "Search: GQA, experts, sliding window, Qwen4…"
+glossary_url: /glossary
+colophon: "Set in Sofia Sans and Literata. Sizes are weighed: a script builds each architecture without its weights and counts the parameters. An independent study guide; the names belong to their owners."

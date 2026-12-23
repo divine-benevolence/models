@@ -1,0 +1,107 @@
+transformers: { title: "Transformers: model code, configurations and documentation, version 5.27", url: "https://github.com/huggingface/transformers", by: "Hugging Face", year: 2026, kind: "Used throughout", note: "Every size on this site was counted from these model definitions." }
+gallery: { title: "LLM Architecture Gallery", url: "https://sebastianraschka.com/llm-architecture-gallery/", by: "Sebastian Raschka", year: 2026, kind: "Used throughout", note: "The best-known collection of architecture drawings. Recommended." }
+torch: { title: "PyTorch", url: "https://github.com/pytorch/pytorch", by: "PyTorch Foundation", year: 2026, kind: "Used throughout", note: "Its meta device makes weighing a trillion parameters possible on a small computer." }
+attention: { title: "Attention is all you need", url: "https://arxiv.org/abs/1706.03762", by: "Vaswani and others", year: 2017, kind: "Parts" }
+mqa: { title: "Fast transformer decoding: one write-head is all you need", url: "https://arxiv.org/abs/1911.02150", by: "Shazeer", year: 2019, kind: "Parts", note: "Multi-query attention." }
+gqa: { title: "GQA: training generalized multi-query transformer models from multi-head checkpoints", url: "https://arxiv.org/abs/2305.13245", by: "Ainslie and others", year: 2023, kind: "Parts" }
+swiglu: { title: "GLU variants improve transformer", url: "https://arxiv.org/abs/2002.05202", by: "Shazeer", year: 2020, kind: "Parts" }
+rmsnorm: { title: "Root mean square layer normalization", url: "https://arxiv.org/abs/1910.07467", by: "Zhang, Sennrich", year: 2019, kind: "Parts" }
+rope: { title: "RoFormer: enhanced transformer with rotary position embedding", url: "https://arxiv.org/abs/2104.09864", by: "Su and others", year: 2021, kind: "Parts" }
+nope: { title: "The impact of positional encoding on length generalization in transformers", url: "https://arxiv.org/abs/2305.19466", by: "Kazemnejad and others", year: 2023, kind: "Parts" }
+press: { title: "Using the output embedding to improve language models", url: "https://arxiv.org/abs/1608.05859", by: "Press, Wolf", year: 2016, kind: "Parts", note: "One word table for input and output." }
+ffn-kv: { title: "Transformer feed-forward layers are key-value memories", url: "https://arxiv.org/abs/2012.14913", by: "Geva and others", year: 2020, kind: "Parts" }
+resnet: { title: "Deep residual learning for image recognition", url: "https://arxiv.org/abs/1512.03385", by: "He and others", year: 2015, kind: "Parts" }
+qknorm: { title: "Query-key normalization for transformers", url: "https://arxiv.org/abs/2010.04245", by: "Henry and others", year: 2020, kind: "Parts" }
+gatedattn: { title: "Gated attention for large language models", url: "https://arxiv.org/abs/2505.06708", by: "Qiu and others", year: 2025, kind: "Parts" }
+hyper: { title: "Hyper-connections", url: "https://arxiv.org/abs/2409.19606", by: "Zhu and others", year: 2024, kind: "Parts" }
+mhc: { title: "mHC: manifold-constrained hyper-connections", url: "https://arxiv.org/abs/2512.24880", by: "DeepSeek", year: 2025, kind: "Parts" }
+sinkhorn: { title: "Concerning nonnegative matrices and doubly stochastic matrices", url: "https://msp.org/pjm/1967/21-2/p14.xhtml", by: "Sinkhorn, Knopp", year: 1967, kind: "Parts" }
+attnres: { title: "Attention residuals", url: "https://arxiv.org/abs/2603.15031", by: "Moonshot AI", year: 2026, kind: "Parts" }
+moe2017: { title: "Outrageously large neural networks: the sparsely-gated mixture-of-experts layer", url: "https://arxiv.org/abs/1701.06538", by: "Shazeer and others", year: 2017, kind: "Parts" }
+switch: { title: "Switch transformers", url: "https://arxiv.org/abs/2101.03961", by: "Fedus, Zoph, Shazeer", year: 2021, kind: "Parts" }
+glam: { title: "GLaM: efficient scaling of language models with mixture-of-experts", url: "https://arxiv.org/abs/2112.06905", by: "Du and others", year: 2021, kind: "Parts" }
+auxfree: { title: "Auxiliary-loss-free load balancing strategy for mixture-of-experts", url: "https://arxiv.org/abs/2408.15664", by: "Wang and others", year: 2024, kind: "Parts" }
+indexshare: { title: "IndexCache: accelerating sparse attention via cross-layer index reuse", url: "https://arxiv.org/abs/2603.12201", by: "Bai and others", year: 2026, kind: "Parts" }
+gdn: { title: "Gated Delta Networks: improving Mamba2 with delta rule", url: "https://arxiv.org/abs/2412.06464", by: "Yang, Kautz, Hatamizadeh", year: 2024, kind: "Parts" }
+matformer: { title: "MatFormer: nested transformer for elastic inference", url: "https://arxiv.org/abs/2310.07707", by: "Devvrit and others", year: 2023, kind: "Parts" }
+mtp: { title: "Better and faster large language models via multi-token prediction", url: "https://arxiv.org/abs/2404.19737", by: "Gloeckle and others", year: 2024, kind: "Parts" }
+gpt2: { title: "Language models are unsupervised multitask learners", url: "https://github.com/openai/gpt-2", by: "OpenAI", year: 2019, kind: "The kits" }
+llama1: { title: "LLaMA: open and efficient foundation language models", url: "https://arxiv.org/abs/2302.13971", by: "Meta", year: 2023, kind: "The kits" }
+llama2: { title: "Llama 2: open foundation and fine-tuned chat models", url: "https://arxiv.org/abs/2307.09288", by: "Meta", year: 2023, kind: "The kits" }
+llama3: { title: "The Llama 3 herd of models", url: "https://arxiv.org/abs/2407.21783", by: "Meta", year: 2024, kind: "The kits" }
+llama4: { title: "The Llama 4 herd", url: "https://ai.meta.com/blog/llama-4-multimodal-intelligence/", by: "Meta", year: 2025, kind: "The kits" }
+muse: { title: "Muse Spark Open: Meta’s open weights and their licence", url: "https://www.noze.it/en/insights/muse-spark-open-meta-open-weights/", by: "noze", year: 2026, kind: "The kits" }
+muse-tf: { title: "Muse Glimmer and Muse Spark in transformers", url: "https://github.com/huggingface/transformers/tree/main/src/transformers/models", by: "Hugging Face", year: 2026, kind: "The kits" }
+qwen1: { title: "Qwen technical report", url: "https://arxiv.org/abs/2309.16609", by: "Alibaba", year: 2023, kind: "The kits" }
+qwen2: { title: "Qwen2 technical report", url: "https://arxiv.org/abs/2407.10671", by: "Alibaba", year: 2024, kind: "The kits" }
+qwen25: { title: "Qwen2.5 technical report", url: "https://arxiv.org/abs/2412.15115", by: "Alibaba", year: 2024, kind: "The kits" }
+qwen3: { title: "Qwen3 technical report", url: "https://arxiv.org/abs/2505.09388", by: "Alibaba", year: 2025, kind: "The kits" }
+qwen3next: { title: "Qwen3-Next model documentation", url: "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/qwen3_next.md", by: "Alibaba, Hugging Face", year: 2025, kind: "The kits" }
+qwen35: { title: "Qwen3.5 repository", url: "https://github.com/QwenLM/Qwen3.5", by: "Alibaba", year: 2026, kind: "The kits" }
+qwen4: { title: "Qwen4-35B-A3B open weights", url: "https://pandaily.com/qwen4-35b-a3b-open-weights", by: "Pandaily", year: 2026, kind: "The kits" }
+qwen3vl: { title: "Qwen3-VL repository", url: "https://github.com/QwenLM/Qwen3-VL", by: "Alibaba", year: 2025, kind: "The kits" }
+gemma1: { title: "Gemma: open models based on Gemini research and technology", url: "https://arxiv.org/abs/2403.08295", by: "Google DeepMind", year: 2024, kind: "The kits" }
+gemma2: { title: "Gemma 2: improving open language models at a practical size", url: "https://arxiv.org/abs/2408.00118", by: "Google DeepMind", year: 2024, kind: "The kits" }
+gemma3: { title: "Gemma 3 technical report", url: "https://arxiv.org/abs/2503.19786", by: "Google DeepMind", year: 2025, kind: "The kits" }
+gemma3n: { title: "Gemma 3n documentation", url: "https://ai.google.dev/gemma/docs/gemma-3n", by: "Google", year: 2025, kind: "The kits" }
+gemma4: { title: "Gemma 4 documentation", url: "https://ai.google.dev/gemma/docs/core", by: "Google", year: 2026, kind: "The kits" }
+diffgemma: { title: "DiffusionGemma model documentation", url: "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/diffusion_gemma.md", by: "Google, Hugging Face", year: 2026, kind: "The kits" }
+dsmoe: { title: "DeepSeekMoE: towards ultimate expert specialization", url: "https://arxiv.org/abs/2401.06066", by: "DeepSeek", year: 2024, kind: "The kits" }
+dsv2: { title: "DeepSeek-V2: a strong, economical and efficient mixture-of-experts language model", url: "https://arxiv.org/abs/2405.04434", by: "DeepSeek", year: 2024, kind: "The kits" }
+dsv3: { title: "DeepSeek-V3 technical report", url: "https://arxiv.org/abs/2412.19437", by: "DeepSeek", year: 2024, kind: "The kits" }
+r1: { title: "DeepSeek-R1: incentivizing reasoning capability in LLMs via reinforcement learning", url: "https://arxiv.org/abs/2501.12948", by: "DeepSeek", year: 2025, kind: "The kits" }
+dsv32: { title: "DeepSeek-V3.2: pushing the frontier of open large language models", url: "https://arxiv.org/abs/2512.02556", by: "DeepSeek", year: 2025, kind: "The kits" }
+dsv4: { title: "DeepSeek-V4 technical report", url: "https://arxiv.org/abs/2606.19348", by: "DeepSeek", year: 2026, kind: "The kits" }
+dsv4-news: { title: "DeepSeek-V4 release note, 24 April 2026", url: "https://api-docs.deepseek.com/news/news260424", by: "DeepSeek", year: 2026, kind: "The kits" }
+dsv41: { title: "DeepSeek-V4.1 Flash", url: "https://arxiv.org/abs/2609.19969", by: "DeepSeek", year: 2026, kind: "The kits" }
+mistral7b: { title: "Mistral 7B", url: "https://arxiv.org/abs/2310.06825", by: "Mistral AI", year: 2023, kind: "The kits" }
+mixtral: { title: "Mixtral of experts", url: "https://arxiv.org/abs/2401.04088", by: "Mistral AI", year: 2024, kind: "The kits" }
+mixtral22: { title: "Mixtral 8x22B: cheaper, better, faster, stronger", url: "https://mistral.ai/news/mixtral-8x22b", by: "Mistral AI", year: 2024, kind: "The kits" }
+mistral4: { title: "Mistral Small 4 in transformers", url: "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/mistral4.md", by: "Mistral AI, Hugging Face", year: 2026, kind: "The kits" }
+mistral-large4: { title: "Mistral Large 4 in transformers", url: "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/mistral_large4.md", by: "Mistral AI, Hugging Face", year: 2026, kind: "The kits" }
+mistral5: { title: "Release notes: Mistral 5 Nano and Flash public preview, 17 December 2026", url: "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview", by: "Mistral AI", year: 2026, kind: "The kits" }
+phi1: { title: "Textbooks are all you need", url: "https://arxiv.org/abs/2306.11644", by: "Microsoft", year: 2023, kind: "The kits" }
+phi3: { title: "Phi-3 technical report", url: "https://arxiv.org/abs/2404.14219", by: "Microsoft", year: 2024, kind: "The kits" }
+phi4: { title: "Phi-4 technical report", url: "https://arxiv.org/abs/2412.08905", by: "Microsoft", year: 2024, kind: "The kits" }
+phi4v: { title: "Phi-4-reasoning-vision-15B", url: "https://www.microsoft.com/en-us/research/blog/phi-4-reasoning-vision-and-the-lessons-of-training-a-multimodal-reasoning-model/", by: "Microsoft Research", year: 2026, kind: "The kits" }
+smollm3: { title: "SmolLM3: smol, multilingual, long-context reasoner", url: "https://github.com/huggingface/smollm", by: "Hugging Face", year: 2025, kind: "The kits" }
+lfm3: { title: "LFM3 in transformers", url: "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/lfm3.md", by: "Liquid AI, Hugging Face", year: 2026, kind: "The kits" }
+gptoss: { title: "gpt-oss-120b and gpt-oss-20b model card", url: "https://arxiv.org/abs/2508.10925", by: "OpenAI", year: 2025, kind: "The kits" }
+glm5: { title: "GLM-5 technical report", url: "https://arxiv.org/abs/2602.15763", by: "Z.ai", year: 2026, kind: "The kits" }
+glm53: { title: "GLM-5.3 Flash in transformers", url: "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/glm5_next.md", by: "Z.ai, Hugging Face", year: 2026, kind: "The kits" }
+k2: { title: "Kimi K2: open agentic intelligence", url: "https://arxiv.org/abs/2507.20534", by: "Moonshot AI", year: 2025, kind: "The kits" }
+kimi-linear: { title: "Kimi Linear: an expressive, efficient attention architecture", url: "https://arxiv.org/abs/2510.26692", by: "Moonshot AI", year: 2025, kind: "The kits" }
+k3: { title: "Kimi K3 technical report", url: "https://arxiv.org/abs/2607.24653", by: "Moonshot AI", year: 2026, kind: "The kits" }
+m2: { title: "MiniMax-M2 repository", url: "https://github.com/MiniMax-AI/MiniMax-M2", by: "MiniMax", year: 2025, kind: "The kits" }
+m2why: { title: "Why did MiniMax M2 end up as a full attention model?", url: "https://huggingface.co/blog/MiniMax-AI/why-did-m2-end-up-as-a-full-attention-model", by: "MiniMax", year: 2025, kind: "The kits" }
+mimo: { title: "MiMo-V2-Flash repository", url: "https://github.com/XiaomiMiMo/MiMo-V2-Flash", by: "Xiaomi", year: 2025, kind: "The kits" }
+hy3: { title: "Hy3 in transformers", url: "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/hy_v3.md", by: "Tencent, Hugging Face", year: 2026, kind: "The kits" }
+hy4: { title: "Hy4 preview in transformers", url: "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/hy_v4.md", by: "Tencent, Hugging Face", year: 2026, kind: "The kits" }
+step: { title: "Step-3.7 in transformers", url: "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/step3p7.md", by: "StepFun, Hugging Face", year: 2026, kind: "The kits" }
+inkling: { title: "Inkling and Inkling 2 in transformers", url: "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/inkling2.md", by: "Thinking Machines, Hugging Face", year: 2026, kind: "The kits" }
+vit: { title: "An image is worth 16x16 words", url: "https://arxiv.org/abs/2010.11929", by: "Dosovitskiy and others", year: 2020, kind: "Sight and movement" }
+deit: { title: "Training data-efficient image transformers and distillation through attention", url: "https://arxiv.org/abs/2012.12877", by: "Touvron and others", year: 2020, kind: "Sight and movement" }
+mae: { title: "Masked autoencoders are scalable vision learners", url: "https://arxiv.org/abs/2111.06377", by: "He and others", year: 2021, kind: "Sight and movement" }
+dinov2: { title: "DINOv2: learning robust visual features without supervision", url: "https://arxiv.org/abs/2304.07193", by: "Meta", year: 2023, kind: "Sight and movement" }
+dinov3: { title: "DINOv3", url: "https://arxiv.org/abs/2508.10104", by: "Meta", year: 2025, kind: "Sight and movement" }
+vit22: { title: "Scaling vision transformers to 22 billion parameters", url: "https://arxiv.org/abs/2302.05442", by: "Google", year: 2023, kind: "Sight and movement" }
+siglip2: { title: "SigLIP 2: multilingual vision-language encoders", url: "https://arxiv.org/abs/2502.14786", by: "Google DeepMind", year: 2025, kind: "Sight and movement" }
+vjepa: { title: "V-JEPA 2: self-supervised video models enable understanding, prediction and planning", url: "https://arxiv.org/abs/2506.09985", by: "Meta", year: 2025, kind: "Sight and movement" }
+clip: { title: "Learning transferable visual models from natural language supervision", url: "https://arxiv.org/abs/2103.00020", by: "OpenAI", year: 2021, kind: "Sight and movement" }
+llava: { title: "Visual instruction tuning", url: "https://arxiv.org/abs/2304.08485", by: "Liu and others", year: 2023, kind: "Sight and movement", note: "LLaVA." }
+flamingo: { title: "Flamingo: a visual language model for few-shot learning", url: "https://arxiv.org/abs/2204.14198", by: "DeepMind", year: 2022, kind: "Sight and movement" }
+alpamayo: { title: "Alpamayo-R1: bridging reasoning and action prediction for generalizable autonomous driving", url: "https://arxiv.org/abs/2511.00088", by: "NVIDIA", year: 2025, kind: "Sight and movement" }
+alpamayo-recipes: { title: "Alpamayo recipes", url: "https://github.com/NVlabs/alpamayo-recipes", by: "NVIDIA", year: 2026, kind: "Sight and movement" }
+alpamayo-info: { title: "Alpamayo model information", url: "https://www.nvidia.com/en-us/solutions/autonomous-vehicles/alpamayo/llm-info/", by: "NVIDIA", year: 2026, kind: "Sight and movement" }
+openvla: { title: "OpenVLA: an open-source vision-language-action model", url: "https://arxiv.org/abs/2406.09246", by: "Kim and others", year: 2024, kind: "Sight and movement" }
+pi0: { title: "π0: a vision-language-action flow model for general robot control", url: "https://arxiv.org/abs/2410.24164", by: "Physical Intelligence", year: 2024, kind: "Sight and movement" }
+pi05: { title: "π0.5: a vision-language-action model with open-world generalization", url: "https://arxiv.org/abs/2504.16054", by: "Physical Intelligence", year: 2025, kind: "Sight and movement" }
+dreamzero: { title: "World action models are zero-shot policies", url: "https://arxiv.org/abs/2602.15922", by: "NVIDIA", year: 2026, kind: "Sight and movement", note: "DreamZero." }
+mamba: { title: "Mamba: linear-time sequence modeling with selective state spaces", url: "https://arxiv.org/abs/2312.00752", by: "Gu, Dao", year: 2023, kind: "Other shapes" }
+mamba2: { title: "Transformers are SSMs", url: "https://arxiv.org/abs/2405.21060", by: "Dao, Gu", year: 2024, kind: "Other shapes", note: "Mamba-2." }
+rwkv: { title: "RWKV: reinventing RNNs for the transformer era", url: "https://arxiv.org/abs/2305.13048", by: "Peng and others", year: 2023, kind: "Other shapes" }
+jamba: { title: "Jamba: a hybrid transformer-Mamba language model", url: "https://arxiv.org/abs/2403.19887", by: "AI21 Labs", year: 2024, kind: "Other shapes" }
+nemotronh: { title: "Nemotron-H: a family of accurate and efficient hybrid Mamba-transformer models", url: "https://arxiv.org/abs/2504.03624", by: "NVIDIA", year: 2025, kind: "Other shapes" }
+falconh1: { title: "Falcon-H1: a family of hybrid-head language models", url: "https://arxiv.org/abs/2507.22448", by: "TII", year: 2025, kind: "Other shapes" }
+llada: { title: "Large language diffusion models", url: "https://arxiv.org/abs/2502.09992", by: "Nie and others", year: 2025, kind: "Other shapes", note: "LLaDA." }
+hrm: { title: "HRM-Text in transformers", url: "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/hrm_text.md", by: "Sapient, Hugging Face", year: 2026, kind: "Other shapes" }

@@ -1,0 +1,2814 @@
+[
+{
+"id": "gpt2-xl",
+"name": "GPT-2 XL",
+"by": "OpenAI",
+"fam": "other",
+"date": "2019-11",
+"ctx": 1024,
+"lic": "MIT",
+"attn": "mha",
+"grow": [
+48,
+3200
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"learned"
+],
+"spine": "plain",
+"ff": "mlp",
+"ln": true,
+"marks": [
+"tied"
+],
+"lay": {
+"full": 48
+},
+"note": "The frame every later kit starts from.",
+"total": 1557611200,
+"active": 1557611200,
+"parts": {
+"vocab": 82049600,
+"other": 310400,
+"attention": 491827200,
+"ffn": 983424000
+},
+"layers": 48,
+"width": 1600,
+"heads": 25,
+"kv": null,
+"experts": null,
+"pick": null,
+"vocab": 50257
+},
+{
+"id": "llama-7b",
+"name": "LLaMA 7B",
+"by": "Meta",
+"fam": "llama",
+"date": "2023-02",
+"ctx": 2048,
+"lic": "research only",
+"attn": "mha",
+"grow": [
+32,
+8192
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [],
+"lay": {
+"full": 32
+},
+"note": "Three small swaps to the GPT recipe that everybody copied.",
+"total": 6738415616,
+"active": 6738415616,
+"parts": {
+"vocab": 262144000,
+"attention": 2147614720,
+"ffn": 4328521728,
+"other": 135168
+},
+"layers": 32,
+"width": 4096,
+"heads": 32,
+"kv": 32,
+"experts": null,
+"pick": null,
+"vocab": 32000
+},
+{
+"id": "llama-65b",
+"name": "LLaMA 65B",
+"by": "Meta",
+"fam": "llama",
+"date": "2023-02",
+"ctx": 2048,
+"lic": "research only",
+"attn": "mha",
+"grow": [
+80,
+16384
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [],
+"lay": {
+"full": 80
+},
+"note": "The same kit, larger moulds.",
+"total": 65285660672,
+"active": 65285660672,
+"parts": {
+"vocab": 524288000,
+"attention": 21475491840,
+"ffn": 43285217280,
+"other": 663552
+},
+"layers": 80,
+"width": 8192,
+"heads": 64,
+"kv": 64,
+"experts": null,
+"pick": null,
+"vocab": 32000
+},
+{
+"id": "llama2-70b",
+"name": "Llama 2 70B",
+"by": "Meta",
+"fam": "llama",
+"date": "2023-07",
+"ctx": 4096,
+"lic": "Llama licence",
+"attn": "gqa",
+"grow": [
+80,
+2048
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [],
+"lay": {
+"full": 80
+},
+"note": "Eight query heads share one set of notes.",
+"total": 68976648192,
+"active": 68976648192,
+"parts": {
+"vocab": 524288000,
+"attention": 12080250880,
+"ffn": 56371445760,
+"other": 663552
+},
+"layers": 80,
+"width": 8192,
+"heads": 64,
+"kv": 8,
+"experts": null,
+"pick": null,
+"vocab": 32000
+},
+{
+"id": "llama3-8b",
+"name": "Llama 3 8B",
+"by": "Meta",
+"fam": "llama",
+"date": "2024-04",
+"ctx": 8192,
+"lic": "Llama licence",
+"attn": "gqa",
+"grow": [
+32,
+2048
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [],
+"lay": {
+"full": 32
+},
+"note": "Four times the vocabulary; otherwise deliberately dull.",
+"total": 8030261248,
+"active": 8030261248,
+"parts": {
+"vocab": 1050673152,
+"attention": 1342308352,
+"ffn": 5637144576,
+"other": 135168
+},
+"layers": 32,
+"width": 4096,
+"heads": 32,
+"kv": 8,
+"experts": null,
+"pick": null,
+"vocab": 128256
+},
+{
+"id": "llama3.1-70b",
+"name": "Llama 3.1 70B",
+"by": "Meta",
+"fam": "llama",
+"date": "2024-07",
+"ctx": 131072,
+"lic": "Llama licence",
+"attn": "gqa",
+"grow": [
+80,
+2048
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [],
+"lay": {
+"full": 80
+},
+"note": "The Llama 2 frame with a long context.",
+"total": 70553706496,
+"active": 70553706496,
+"parts": {
+"vocab": 2101346304,
+"attention": 12080250880,
+"ffn": 56371445760,
+"other": 663552
+},
+"layers": 80,
+"width": 8192,
+"heads": 64,
+"kv": 8,
+"experts": null,
+"pick": null,
+"vocab": 128256
+},
+{
+"id": "llama3.1-405b",
+"name": "Llama 3.1 405B",
+"by": "Meta",
+"fam": "llama",
+"date": "2024-07",
+"ctx": 131072,
+"lic": "Llama licence",
+"attn": "gqa",
+"grow": [
+126,
+2048
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [],
+"lay": {
+"full": 126
+},
+"note": "The largest dense kit in this guide.",
+"total": 405853388800,
+"active": 405853388800,
+"parts": {
+"vocab": 4202692608,
+"attention": 71875657728,
+"ffn": 329772957696,
+"other": 2080768
+},
+"layers": 126,
+"width": 16384,
+"heads": 128,
+"kv": 8,
+"experts": null,
+"pick": null,
+"vocab": 128256
+},
+{
+"id": "llama3.2-1b",
+"name": "Llama 3.2 1B",
+"by": "Meta",
+"fam": "llama",
+"date": "2024-09",
+"ctx": 131072,
+"lic": "Llama licence",
+"attn": "gqa",
+"grow": [
+16,
+1024
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [
+"tied"
+],
+"lay": {
+"full": 16
+},
+"note": "Input and output share one word table to save weight.",
+"total": 1235814400,
+"active": 1235814400,
+"parts": {
+"vocab": 262668288,
+"attention": 167804928,
+"ffn": 805306368,
+"other": 34816
+},
+"layers": 16,
+"width": 2048,
+"heads": 32,
+"kv": 8,
+"experts": null,
+"pick": null,
+"vocab": 128256
+},
+{
+"id": "llama3.2-3b",
+"name": "Llama 3.2 3B",
+"by": "Meta",
+"fam": "llama",
+"date": "2024-09",
+"ctx": 131072,
+"lic": "Llama licence",
+"attn": "gqa",
+"grow": [
+28,
+2048
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [
+"tied"
+],
+"lay": {
+"full": 28
+},
+"note": "Pruned and distilled from its larger relatives.",
+"total": 3212749824,
+"active": 3212749824,
+"parts": {
+"vocab": 394002432,
+"attention": 704729088,
+"ffn": 2113929216,
+"other": 89088
+},
+"layers": 28,
+"width": 3072,
+"heads": 24,
+"kv": 8,
+"experts": null,
+"pick": null,
+"vocab": 128256
+},
+{
+"id": "llama4-scout",
+"name": "Llama 4 Scout",
+"by": "Meta",
+"fam": "llama",
+"date": "2025-04",
+"ctx": 10485760,
+"lic": "Llama licence",
+"attn": "gqa",
+"grow": [
+12,
+2048
+],
+"slide": [
+36,
+2048,
+8192
+],
+"pos": [
+"rope",
+"nope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [
+"senses",
+"shared"
+],
+"lay": {
+"full": 12,
+"window": 36
+},
+"note": "Meta's first experts, and layers without positions.",
+"total": 107769861120,
+"active": 17172894720,
+"parts": {
+"vocab": 2068971520,
+"attention": 3020144640,
+"experts": 96636764160,
+"ffn": 6043729920,
+"other": 250880
+},
+"layers": 48,
+"width": 5120,
+"heads": 40,
+"kv": 8,
+"experts": 16,
+"pick": 1,
+"vocab": 202048
+},
+{
+"id": "llama4-maverick",
+"name": "Llama 4 Maverick",
+"by": "Meta",
+"fam": "llama",
+"date": "2025-04",
+"ctx": 1048576,
+"lic": "Llama licence",
+"attn": "gqa",
+"grow": [
+12,
+2048
+],
+"slide": [
+36,
+2048,
+8192
+],
+"pos": [
+"rope",
+"nope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [
+"senses",
+"shared"
+],
+"lay": {
+"full": 12,
+"window": 36
+},
+"note": "Eight times Scout's experts, in every second layer.",
+"total": 400711848960,
+"active": 17184691200,
+"parts": {
+"vocab": 2068971520,
+"attention": 3020144640,
+"ffn": 9075425280,
+"other": 250880,
+"experts": 386547056640
+},
+"layers": 48,
+"width": 5120,
+"heads": 40,
+"kv": 8,
+"experts": 128,
+"pick": 1,
+"vocab": 202048
+},
+{
+"id": "muse-glimmer",
+"name": "Muse Glimmer",
+"by": "Meta",
+"fam": "llama",
+"date": "2026-08",
+"ctx": 131072,
+"lic": "Apache 2.0",
+"attn": "gqa",
+"grow": [
+13,
+512
+],
+"slide": [
+39,
+512,
+2048
+],
+"pos": [
+"rope",
+"nope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [
+"gate",
+"qknorm",
+"sandwich",
+"senses"
+],
+"lay": {
+"full": 13,
+"window": 39
+},
+"note": "A dense 30B for local agents, and the first Meta kit after Llama.",
+"total": 29776626688,
+"active": 29776626688,
+"parts": {
+"senses": 1921845760,
+"vocab": 2689662976,
+"attention": 4430579712,
+"ffn": 20733493248,
+"other": 1044992
+},
+"layers": 52,
+"width": 6656,
+"heads": 32,
+"kv": 2,
+"experts": null,
+"pick": null,
+"vocab": 202048
+},
+{
+"id": "muse-spark-open",
+"name": "Muse Spark Open",
+"by": "Meta",
+"fam": "llama",
+"date": "2026-10",
+"ctx": 1048576,
+"lic": "Muse licence",
+"attn": "gqa",
+"grow": [
+16,
+2048
+],
+"slide": [
+46,
+2048,
+2048
+],
+"pos": [
+"rope",
+"nope"
+],
+"spine": "gated",
+"ff": "moe",
+"ln": false,
+"marks": [
+"gate",
+"qknorm",
+"sandwich",
+"senses"
+],
+"lay": {
+"full": 16,
+"window": 46
+},
+"note": "Experts of Meta's own shape, with ears as well as eyes.",
+"total": 822036513792,
+"active": 44105875968,
+"parts": {
+"senses": 2045977600,
+"vocab": 3310354432,
+"attention": 13522944000,
+"ffn": 130023424,
+"experts": 803025174528,
+"other": 2039808
+},
+"layers": 62,
+"width": 8192,
+"heads": 128,
+"kv": 16,
+"experts": 256,
+"pick": 8,
+"vocab": 202048
+},
+{
+"id": "qwen2-7b",
+"name": "Qwen2 7B",
+"by": "Alibaba",
+"fam": "qwen",
+"date": "2024-06",
+"ctx": 131072,
+"lic": "Apache 2.0",
+"attn": "gqa",
+"grow": [
+28,
+1024
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [
+"bias"
+],
+"lay": {
+"full": 28
+},
+"note": "Shared notes for every size, and a small offset on the queries.",
+"total": 7615616512,
+"active": 7615616512,
+"parts": {
+"vocab": 1089994752,
+"attention": 822312960,
+"ffn": 5703204864,
+"other": 103936
+},
+"layers": 28,
+"width": 3584,
+"heads": 28,
+"kv": 4,
+"experts": null,
+"pick": null,
+"vocab": 152064
+},
+{
+"id": "qwen2.5-72b",
+"name": "Qwen2.5 72B",
+"by": "Alibaba",
+"fam": "qwen",
+"date": "2024-09",
+"ctx": 131072,
+"lic": "Qwen licence",
+"attn": "gqa",
+"grow": [
+80,
+2048
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [
+"bias"
+],
+"lay": {
+"full": 80
+},
+"note": "The same mould, more and better data.",
+"total": 72706203648,
+"active": 72706203648,
+"parts": {
+"vocab": 2491416576,
+"attention": 12081070080,
+"ffn": 58133053440,
+"other": 663552
+},
+"layers": 80,
+"width": 8192,
+"heads": 64,
+"kv": 8,
+"experts": null,
+"pick": null,
+"vocab": 152064
+},
+{
+"id": "qwen3-8b",
+"name": "Qwen3 8B",
+"by": "Alibaba",
+"fam": "qwen",
+"date": "2025-04",
+"ctx": 40960,
+"lic": "Apache 2.0",
+"attn": "gqa",
+"grow": [
+36,
+2048
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [
+"qknorm"
+],
+"lay": {
+"full": 36
+},
+"note": "The offset goes; normalised queries and keys arrive.",
+"total": 8190735360,
+"active": 8190735360,
+"parts": {
+"vocab": 1244659712,
+"attention": 1510106112,
+"ffn": 5435817984,
+"other": 151552
+},
+"layers": 36,
+"width": 4096,
+"heads": 32,
+"kv": 8,
+"experts": null,
+"pick": null,
+"vocab": 151936
+},
+{
+"id": "qwen3-32b",
+"name": "Qwen3 32B",
+"by": "Alibaba",
+"fam": "qwen",
+"date": "2025-04",
+"ctx": 40960,
+"lic": "Apache 2.0",
+"attn": "gqa",
+"grow": [
+64,
+2048
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [
+"qknorm"
+],
+"lay": {
+"full": 64
+},
+"note": "The last big dense kit before the hybrids.",
+"total": 32762123264,
+"active": 32762123264,
+"parts": {
+"vocab": 1555824640,
+"attention": 6040141824,
+"ffn": 25165824000,
+"other": 332800
+},
+"layers": 64,
+"width": 5120,
+"heads": 64,
+"kv": 8,
+"experts": null,
+"pick": null,
+"vocab": 151936
+},
+{
+"id": "qwen3-235b",
+"name": "Qwen3 235B",
+"by": "Alibaba",
+"fam": "qwen",
+"date": "2025-04",
+"ctx": 40960,
+"lic": "Apache 2.0",
+"attn": "gqa",
+"grow": [
+94,
+1024
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [
+"qknorm"
+],
+"lay": {
+"full": 94
+},
+"note": "128 experts per layer, 8 at work.",
+"total": 235093634560,
+"active": 22190763520,
+"parts": {
+"vocab": 1244659712,
+"attention": 6702906880,
+"experts": 227096395776,
+"ffn": 49283072,
+"other": 389120
+},
+"layers": 94,
+"width": 4096,
+"heads": 64,
+"kv": 4,
+"experts": 128,
+"pick": 8,
+"vocab": 151936
+},
+{
+"id": "qwen3-next-80b",
+"name": "Qwen3-Next 80B",
+"by": "Alibaba",
+"fam": "qwen",
+"date": "2025-09",
+"ctx": 262144,
+"lic": "Apache 2.0",
+"attn": "gqa",
+"grow": [
+12,
+1024
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [
+"qknorm",
+"shared"
+],
+"lay": {
+"full": 12,
+"linear": 36
+},
+"note": "Three layers in four stop rereading and keep a summary.",
+"total": 79674391296,
+"active": 3874929408,
+"parts": {
+"vocab": 622329856,
+"state": 1213864704,
+"ffn": 201424896,
+"experts": 77309411328,
+"other": 100352,
+"attention": 327260160
+},
+"layers": 48,
+"width": 2048,
+"heads": 16,
+"kv": 2,
+"experts": 512,
+"pick": 10,
+"vocab": 151936
+},
+{
+"id": "qwen3.5-9b",
+"name": "Qwen3.5 9B",
+"by": "Alibaba",
+"fam": "qwen",
+"date": "2026-02",
+"ctx": 262144,
+"lic": "Apache 2.0",
+"attn": "gqa",
+"grow": [
+8,
+2048
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [
+"qknorm",
+"senses"
+],
+"lay": {
+"full": 8,
+"linear": 24
+},
+"note": "The hybrid in a dense kit, with eyes from birth.",
+"total": 9407453936,
+"active": 9407453936,
+"parts": {
+"senses": 453650672,
+"vocab": 2034237440,
+"state": 1617695232,
+"ffn": 4831838208,
+"other": 135168,
+"attention": 469897216
+},
+"layers": 32,
+"width": 4096,
+"heads": 16,
+"kv": 4,
+"experts": null,
+"pick": null,
+"vocab": 248320
+},
+{
+"id": "qwen3.5-35b",
+"name": "Qwen3.5 35B",
+"by": "Alibaba",
+"fam": "qwen",
+"date": "2026-02",
+"ctx": 262144,
+"lic": "Apache 2.0",
+"attn": "gqa",
+"grow": [
+10,
+1024
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [
+"qknorm",
+"senses",
+"shared"
+],
+"lay": {
+"full": 10,
+"linear": 30
+},
+"note": "The hybrid with 256 experts.",
+"total": 35114261360,
+"active": 3908639600,
+"parts": {
+"senses": 453650672,
+"vocab": 1017118720,
+"state": 1011553920,
+"ffn": 146882560,
+"experts": 32212254720,
+"other": 83968,
+"attention": 272716800
+},
+"layers": 40,
+"width": 2048,
+"heads": 16,
+"kv": 2,
+"experts": 256,
+"pick": 8,
+"vocab": 248320
+},
+{
+"id": "qwen4-35b",
+"name": "Qwen4 35B",
+"by": "Alibaba",
+"fam": "qwen",
+"date": "2026-12",
+"ctx": 1048576,
+"lic": "Apache 2.0",
+"attn": "gqa",
+"grow": [
+10,
+1024
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "hyper",
+"ff": "moe",
+"ln": false,
+"marks": [
+"conv",
+"lookup",
+"qknorm",
+"senses",
+"shared"
+],
+"lay": {
+"sparse": 10,
+"linear": 30
+},
+"note": "Sparse and linear attention together, and a phrase book of 20 billion weights.",
+"total": 56051835248,
+"active": 4355572080,
+"parts": {
+"senses": 446571248,
+"vocab": 1017118720,
+"state": 1016804992,
+"ffn": 358236160,
+"experts": 32212254720,
+"attention": 510208000,
+"lookup": 20490641408
+},
+"layers": 40,
+"width": 2048,
+"heads": 16,
+"kv": 2,
+"experts": 256,
+"pick": 8,
+"vocab": 248320
+},
+{
+"id": "gemma-7b",
+"name": "Gemma 7B",
+"by": "Google",
+"fam": "gemma",
+"date": "2024-02",
+"ctx": 8192,
+"lic": "Gemma terms",
+"attn": "mha",
+"grow": [
+28,
+8192
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [
+"tied"
+],
+"lay": {
+"full": 28
+},
+"note": "A very large vocabulary shared by input and output.",
+"total": 8537680896,
+"active": 8537680896,
+"parts": {
+"vocab": 786432000,
+"attention": 1409372160,
+"ffn": 6341787648,
+"other": 89088
+},
+"layers": 28,
+"width": 3072,
+"heads": 16,
+"kv": 16,
+"experts": null,
+"pick": null,
+"vocab": 256000
+},
+{
+"id": "gemma2-27b",
+"name": "Gemma 2 27B",
+"by": "Google",
+"fam": "gemma",
+"date": "2024-06",
+"ctx": 8192,
+"lic": "Gemma terms",
+"attn": "gqa",
+"grow": [
+23,
+4096
+],
+"slide": [
+23,
+4096,
+4096
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [
+"sandwich",
+"tied"
+],
+"lay": {
+"full": 23,
+"window": 23
+},
+"note": "Near-sighted layers alternate with far-sighted ones.",
+"total": 27227128320,
+"active": 27227128320,
+"parts": {
+"vocab": 1179648000,
+"attention": 2604874752,
+"ffn": 23441965056,
+"other": 640512
+},
+"layers": 46,
+"width": 4608,
+"heads": 32,
+"kv": 16,
+"experts": null,
+"pick": null,
+"vocab": 256000
+},
+{
+"id": "gemma3-27b",
+"name": "Gemma 3 27B",
+"by": "Google",
+"fam": "gemma",
+"date": "2025-03",
+"ctx": 131072,
+"lic": "Gemma terms",
+"attn": "gqa",
+"grow": [
+10,
+4096
+],
+"slide": [
+52,
+4096,
+1024
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [
+"qknorm",
+"sandwich",
+"senses",
+"tied"
+],
+"lay": {
+"full": 10,
+"window": 52
+},
+"note": "Five near-sighted layers for each far-sighted one.",
+"total": 27447644992,
+"active": 27447644992,
+"parts": {
+"senses": 438298688,
+"vocab": 1409630208,
+"attention": 4096087040,
+"ffn": 21502623744,
+"other": 1005312
+},
+"layers": 62,
+"width": 5376,
+"heads": 32,
+"kv": 16,
+"experts": null,
+"pick": null,
+"vocab": 262208
+},
+{
+"id": "gemma4-e2b",
+"name": "Gemma 4 E2B",
+"by": "Google",
+"fam": "gemma",
+"date": "2026-04",
+"ctx": 131072,
+"lic": "Apache 2.0",
+"attn": "mqa",
+"grow": [
+3,
+1024
+],
+"slide": [
+12,
+512,
+512
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [
+"lookup",
+"qknorm",
+"sandwich",
+"senses",
+"tied"
+],
+"lay": {
+"full": 7,
+"window": 28
+},
+"note": "Half of its weight is a lookup table that can stay in slow memory.",
+"total": 4628569344,
+"active": 2238417408,
+"parts": {
+"vocab": 402653184,
+"attention": 278466048,
+"ffn": 1557135360,
+"other": 162816,
+"lookup": 2390151936
+},
+"layers": 35,
+"width": 1536,
+"heads": 8,
+"kv": 1,
+"experts": null,
+"pick": null,
+"vocab": 262144
+},
+{
+"id": "gemma4-31b",
+"name": "Gemma 4 31B",
+"by": "Google",
+"fam": "gemma",
+"date": "2026-04",
+"ctx": 262144,
+"lic": "Apache 2.0",
+"attn": "gqa",
+"grow": [
+10,
+4096
+],
+"slide": [
+50,
+8192,
+1024
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [
+"qknorm",
+"sandwich",
+"senses",
+"tied"
+],
+"lay": {
+"full": 10,
+"window": 50
+},
+"note": "Global layers get larger heads whose keys double as values.",
+"total": 30697345280,
+"active": 30697345280,
+"parts": {
+"vocab": 1409286144,
+"attention": 8478095360,
+"ffn": 20808990720,
+"other": 973056
+},
+"layers": 60,
+"width": 5376,
+"heads": 32,
+"kv": 16,
+"experts": null,
+"pick": null,
+"vocab": 262144
+},
+{
+"id": "gemma4-26b",
+"name": "Gemma 4 26B",
+"by": "Google",
+"fam": "gemma",
+"date": "2026-04",
+"ctx": 262144,
+"lic": "Apache 2.0",
+"attn": "gqa",
+"grow": [
+5,
+2048
+],
+"slide": [
+25,
+4096,
+1024
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [
+"qknorm",
+"sandwich",
+"senses",
+"tied"
+],
+"lay": {
+"full": 5,
+"window": 25
+},
+"note": "Google's first open experts, beside an ordinary layer and not instead of it.",
+"total": 25233141760,
+"active": 3822526960,
+"parts": {
+"vocab": 738197504,
+"attention": 1110282240,
+"ffn": 535265280,
+"other": 11407616,
+"experts": 22837989120
+},
+"layers": 30,
+"width": 2816,
+"heads": 16,
+"kv": 8,
+"experts": 128,
+"pick": 8,
+"vocab": 262144
+},
+{
+"id": "deepseek-v2",
+"name": "DeepSeek-V2",
+"by": "DeepSeek",
+"fam": "deepseek",
+"date": "2024-05",
+"ctx": 131072,
+"lic": "DeepSeek licence",
+"attn": "mla",
+"grow": [
+60,
+576
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [
+"shared"
+],
+"lay": {
+"full": 60
+},
+"note": "Notes folded to a fraction of their size, and small experts.",
+"total": 235741434880,
+"active": 21375800320,
+"parts": {
+"vocab": 1048576000,
+"attention": 8953958400,
+"ffn": 3021045760,
+"other": 312320,
+"experts": 222717542400
+},
+"layers": 60,
+"width": 5120,
+"heads": 128,
+"kv": 128,
+"experts": 160,
+"pick": 6,
+"vocab": 102400
+},
+{
+"id": "deepseek-v3",
+"name": "DeepSeek-V3",
+"by": "DeepSeek",
+"fam": "deepseek",
+"date": "2024-12",
+"ctx": 131072,
+"lic": "DeepSeek licence",
+"attn": "mla",
+"grow": [
+61,
+576
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [
+"shared"
+],
+"lay": {
+"full": 61
+},
+"note": "The pattern most large open kits still follow.",
+"total": 671026404352,
+"active": 37552282624,
+"parts": {
+"vocab": 1853358080,
+"attention": 11413984256,
+"ffn": 3849846784,
+"other": 444416,
+"experts": 653908770816
+},
+"layers": 61,
+"width": 7168,
+"heads": 128,
+"kv": 128,
+"experts": 256,
+"pick": 8,
+"vocab": 129280
+},
+{
+"id": "deepseek-v3.2",
+"name": "DeepSeek-V3.2",
+"by": "DeepSeek",
+"fam": "deepseek",
+"date": "2025-09",
+"ctx": 131072,
+"lic": "MIT",
+"attn": "mla",
+"grow": [
+61,
+704
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [
+"shared"
+],
+"lay": {
+"sparse": 61
+},
+"note": "A small scout decides which 2,048 words are worth rereading.",
+"total": 671877929216,
+"active": 38403807488,
+"parts": {
+"vocab": 1853358080,
+"attention": 12265509120,
+"ffn": 3849846784,
+"other": 444416,
+"experts": 653908770816
+},
+"layers": 61,
+"width": 7168,
+"heads": 128,
+"kv": 128,
+"experts": 256,
+"pick": 8,
+"vocab": 129280
+},
+{
+"id": "deepseek-v4-flash",
+"name": "DeepSeek-V4 Flash",
+"by": "DeepSeek",
+"fam": "deepseek",
+"date": "2026-04",
+"ctx": 1048576,
+"lic": "MIT",
+"attn": "mqa",
+"grow": [
+0,
+0
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "hyper",
+"ff": "moe",
+"ln": false,
+"marks": [
+"shared"
+],
+"lay": {
+"sparse": 43
+},
+"note": "One set of notes, compressed four-fold or 128-fold, and a wider spine.",
+"total": 284325869015,
+"active": 13793261015,
+"parts": {
+"vocab": 1059061760,
+"attention": 5097042249,
+"ffn": 1144128649,
+"experts": 277025390592,
+"other": 245765
+},
+"layers": 43,
+"width": 4096,
+"heads": 64,
+"kv": 1,
+"experts": 256,
+"pick": 6,
+"vocab": 129280
+},
+{
+"id": "deepseek-v4-pro",
+"name": "DeepSeek-V4 Pro",
+"by": "DeepSeek",
+"fam": "deepseek",
+"date": "2026-04",
+"ctx": 1048576,
+"lic": "MIT",
+"attn": "mqa",
+"grow": [
+0,
+0
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "hyper",
+"ff": "moe",
+"ln": false,
+"marks": [
+"shared"
+],
+"lay": {
+"sparse": 61
+},
+"note": "The heaviest kit weighed here.",
+"total": 1572973188067,
+"active": 49755067363,
+"parts": {
+"vocab": 1853358080,
+"attention": 19483526511,
+"ffn": 4239558255,
+"experts": 1547396186112,
+"other": 559109
+},
+"layers": 61,
+"width": 7168,
+"heads": 128,
+"kv": 1,
+"experts": 384,
+"pick": 6,
+"vocab": 129280
+},
+{
+"id": "mistral-7b",
+"name": "Mistral 7B",
+"by": "Mistral",
+"fam": "mistral",
+"date": "2023-09",
+"ctx": 8192,
+"lic": "Apache 2.0",
+"attn": "gqa",
+"grow": [
+0,
+0
+],
+"slide": [
+32,
+2048,
+4096
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [],
+"lay": {
+"window": 32
+},
+"note": "A sliding window made a small kit read long pages cheaply.",
+"total": 7241732096,
+"active": 7241732096,
+"parts": {
+"vocab": 262144000,
+"attention": 1342308352,
+"ffn": 5637144576,
+"other": 135168
+},
+"layers": 32,
+"width": 4096,
+"heads": 32,
+"kv": 8,
+"experts": null,
+"pick": null,
+"vocab": 32000
+},
+{
+"id": "mixtral-8x7b",
+"name": "Mixtral 8x7B",
+"by": "Mistral",
+"fam": "mistral",
+"date": "2023-12",
+"ctx": 32768,
+"lic": "Apache 2.0",
+"attn": "gqa",
+"grow": [
+32,
+2048
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [],
+"lay": {
+"full": 32
+},
+"note": "Eight experts, two at a time: the kit that made experts popular.",
+"total": 46702792704,
+"active": 12879925248,
+"parts": {
+"vocab": 262144000,
+"attention": 1342308352,
+"ffn": 1048576,
+"experts": 45097156608,
+"other": 135168
+},
+"layers": 32,
+"width": 4096,
+"heads": 32,
+"kv": 8,
+"experts": 8,
+"pick": 2,
+"vocab": 32000
+},
+{
+"id": "mixtral-8x22b",
+"name": "Mixtral 8x22B",
+"by": "Mistral",
+"fam": "mistral",
+"date": "2024-04",
+"ctx": 65536,
+"lic": "Apache 2.0",
+"attn": "gqa",
+"grow": [
+56,
+2048
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [],
+"lay": {
+"full": 56
+},
+"note": "The same idea, larger moulds.",
+"total": 140630071296,
+"active": 39161468928,
+"parts": {
+"vocab": 402653184,
+"attention": 4932845568,
+"ffn": 2752512,
+"experts": 135291469824,
+"other": 350208
+},
+"layers": 56,
+"width": 6144,
+"heads": 48,
+"kv": 8,
+"experts": 8,
+"pick": 2,
+"vocab": 32768
+},
+{
+"id": "mistral-small-4",
+"name": "Mistral Small 4",
+"by": "Mistral",
+"fam": "mistral",
+"date": "2026-03",
+"ctx": 262144,
+"lic": "Apache 2.0",
+"attn": "mla",
+"grow": [
+36,
+320
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [
+"senses",
+"shared"
+],
+"lay": {
+"full": 36
+},
+"note": "DeepSeek's frame in a kit called small.",
+"total": 118972826624,
+"active": 6632588288,
+"parts": {
+"vocab": 1073741824,
+"attention": 1009972224,
+"experts": 115964116992,
+"ffn": 924844032,
+"other": 151552
+},
+"layers": 36,
+"width": 4096,
+"heads": 32,
+"kv": 32,
+"experts": 128,
+"pick": 4,
+"vocab": 131072
+},
+{
+"id": "mistral-large-4",
+"name": "Mistral Large 4",
+"by": "Mistral",
+"fam": "mistral",
+"date": "2026-10",
+"ctx": 1048576,
+"lic": "see model card",
+"attn": "mla",
+"grow": [
+63,
+704
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope",
+"nope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [
+"senses",
+"shared"
+],
+"lay": {
+"sparse": 72
+},
+"note": "Some layers borrow another layer's notes.",
+"total": 1051822421536,
+"active": 54802806304,
+"parts": {
+"senses": 1704218624,
+"vocab": 2516582400,
+"attention": 9870331392,
+"ffn": 8549302272,
+"other": 448544,
+"experts": 1029181538304
+},
+"layers": 72,
+"width": 6144,
+"heads": 64,
+"kv": 64,
+"experts": 128,
+"pick": 4,
+"vocab": 204800
+},
+{
+"id": "phi-2",
+"name": "Phi-2",
+"by": "Microsoft",
+"fam": "small",
+"date": "2023-12",
+"ctx": 2048,
+"lic": "MIT",
+"attn": "mha",
+"grow": [
+32,
+5120
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "mlp",
+"ln": true,
+"marks": [
+"bias"
+],
+"lay": {
+"full": 32
+},
+"note": "A small kit raised on textbooks.",
+"total": 2779683840,
+"active": 2779683840,
+"parts": {
+"vocab": 262195200,
+"attention": 839188480,
+"ffn": 1678131200,
+"other": 168960
+},
+"layers": 32,
+"width": 2560,
+"heads": 32,
+"kv": 32,
+"experts": null,
+"pick": null,
+"vocab": 51200
+},
+{
+"id": "phi-3-mini",
+"name": "Phi-3 mini",
+"by": "Microsoft",
+"fam": "small",
+"date": "2024-04",
+"ctx": 131072,
+"lic": "MIT",
+"attn": "mha",
+"grow": [
+32,
+6144
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [],
+"lay": {
+"full": 32
+},
+"note": "Phi moves to the Llama frame.",
+"total": 3821079552,
+"active": 3821079552,
+"parts": {
+"vocab": 197001216,
+"attention": 1208057856,
+"ffn": 2415919104,
+"other": 101376
+},
+"layers": 32,
+"width": 3072,
+"heads": 32,
+"kv": 32,
+"experts": null,
+"pick": null,
+"vocab": 32064
+},
+{
+"id": "phi-4",
+"name": "Phi-4",
+"by": "Microsoft",
+"fam": "small",
+"date": "2024-12",
+"ctx": 16384,
+"lic": "MIT",
+"attn": "gqa",
+"grow": [
+40,
+2560
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [],
+"lay": {
+"full": 40
+},
+"note": "An ordinary frame; the work went into the data.",
+"total": 14659507200,
+"active": 14659507200,
+"parts": {
+"vocab": 1027604480,
+"attention": 2621644800,
+"ffn": 11010048000,
+"other": 209920
+},
+"layers": 40,
+"width": 5120,
+"heads": 40,
+"kv": 10,
+"experts": null,
+"pick": null,
+"vocab": 100352
+},
+{
+"id": "smollm3-3b",
+"name": "SmolLM3 3B",
+"by": "Hugging Face",
+"fam": "small",
+"date": "2025-07",
+"ctx": 65536,
+"lic": "Apache 2.0",
+"attn": "gqa",
+"grow": [
+36,
+1024
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope",
+"nope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [
+"tied"
+],
+"lay": {
+"full": 36
+},
+"note": "Every recipe step is public, data included.",
+"total": 3075098624,
+"active": 3075098624,
+"parts": {
+"vocab": 262668288,
+"attention": 377561088,
+"ffn": 2434793472,
+"other": 75776
+},
+"layers": 36,
+"width": 2048,
+"heads": 16,
+"kv": 4,
+"experts": null,
+"pick": null,
+"vocab": 128256
+},
+{
+"id": "lfm3-1.7b",
+"name": "LFM3 1.7B",
+"by": "Liquid AI",
+"fam": "small",
+"date": "2026-11",
+"ctx": 128000,
+"lic": "see model card",
+"attn": "gqa",
+"grow": [
+6,
+1024
+],
+"slide": [
+5,
+1024,
+256
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [
+"conv",
+"gate",
+"qknorm",
+"sandwich",
+"tied"
+],
+"lay": {
+"full": 6,
+"window": 5,
+"conv": 13
+},
+"note": "More than half of its layers are short convolutions.",
+"total": 1728801536,
+"active": 1728801536,
+"parts": {
+"vocab": 262146048,
+"state": 218290176,
+"ffn": 1132560384,
+"other": 98304,
+"attention": 115706624
+},
+"layers": 24,
+"width": 2048,
+"heads": 16,
+"kv": 4,
+"experts": null,
+"pick": null,
+"vocab": 128000
+},
+{
+"id": "gpt-oss-20b",
+"name": "gpt-oss-20b",
+"by": "OpenAI",
+"fam": "other",
+"date": "2025-08",
+"ctx": 131072,
+"lic": "Apache 2.0",
+"attn": "gqa",
+"grow": [
+12,
+1024
+],
+"slide": [
+12,
+1024,
+128
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [
+"bias"
+],
+"lay": {
+"full": 12,
+"window": 12
+},
+"note": "Shipped with its experts already folded to four bits.",
+"total": 20914757184,
+"active": 4187440704,
+"parts": {
+"vocab": 1158266880,
+"attention": 637272576,
+"ffn": 2212608,
+"experts": 19116933120,
+"other": 72000
+},
+"layers": 24,
+"width": 2880,
+"heads": 64,
+"kv": 8,
+"experts": 32,
+"pick": 4,
+"vocab": 201088
+},
+{
+"id": "gpt-oss-120b",
+"name": "gpt-oss-120b",
+"by": "OpenAI",
+"fam": "other",
+"date": "2025-08",
+"ctx": 131072,
+"lic": "Apache 2.0",
+"attn": "gqa",
+"grow": [
+18,
+1024
+],
+"slide": [
+18,
+1024,
+128
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [
+"bias"
+],
+"lay": {
+"full": 18,
+"window": 18
+},
+"note": "OpenAI's first open language kit since GPT-2.",
+"total": 116829156672,
+"active": 5711982912,
+"parts": {
+"vocab": 1158266880,
+"attention": 955908864,
+"ffn": 13275648,
+"experts": 114701598720,
+"other": 106560
+},
+"layers": 36,
+"width": 2880,
+"heads": 64,
+"kv": 8,
+"experts": 128,
+"pick": 4,
+"vocab": 201088
+},
+{
+"id": "glm-5",
+"name": "GLM-5",
+"by": "Z.ai",
+"fam": "other",
+"date": "2026-02",
+"ctx": 202752,
+"lic": "MIT",
+"attn": "mla",
+"grow": [
+78,
+704
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [
+"shared"
+],
+"lay": {
+"sparse": 78
+},
+"note": "DeepSeek's scout, reused by its neighbours from version 5.2.",
+"total": 743911199232,
+"active": 41784709632,
+"parts": {
+"vocab": 1903165440,
+"attention": 13603219968,
+"ffn": 3628597248,
+"other": 485376,
+"experts": 724775731200
+},
+"layers": 78,
+"width": 6144,
+"heads": 64,
+"kv": 64,
+"experts": 256,
+"pick": 8,
+"vocab": 154880
+},
+{
+"id": "glm-5.3-flash",
+"name": "GLM-5.3 Flash",
+"by": "Z.ai",
+"fam": "other",
+"date": "2026-08",
+"ctx": 1048576,
+"lic": "see model card",
+"attn": "mla",
+"grow": [
+11,
+640
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"nope"
+],
+"spine": "hyper",
+"ff": "moe",
+"ln": false,
+"marks": [
+"gate",
+"qknorm",
+"senses",
+"shared"
+],
+"lay": {
+"sparse": 11,
+"linear": 34
+},
+"note": "Linear and sparse attention, with a wider spine and eyes.",
+"total": 313786889214,
+"active": 17836798974,
+"parts": {
+"senses": 460072448,
+"vocab": 1268776960,
+"attention": 6074853695,
+"ffn": 1577190591,
+"other": 188416,
+"experts": 304405807104
+},
+"layers": 45,
+"width": 4096,
+"heads": 64,
+"kv": 64,
+"experts": 288,
+"pick": 8,
+"vocab": 154880
+},
+{
+"id": "minimax-m2",
+"name": "MiniMax-M2",
+"by": "MiniMax",
+"fam": "other",
+"date": "2025-10",
+"ctx": 196608,
+"lic": "MIT",
+"attn": "gqa",
+"grow": [
+62,
+2048
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [
+"qknorm"
+],
+"lay": {
+"full": 62
+},
+"note": "Went back from linear to full attention, and said why.",
+"total": 228689748992,
+"active": 11030537216,
+"parts": {
+"vocab": 1229193216,
+"attention": 2731126784,
+"ffn": 48758784,
+"experts": 224680476672,
+"other": 193536
+},
+"layers": 62,
+"width": 3072,
+"heads": 48,
+"kv": 8,
+"experts": 256,
+"pick": 8,
+"vocab": 200064
+},
+{
+"id": "kimi-k2",
+"name": "Kimi K2",
+"by": "Moonshot AI",
+"fam": "other",
+"date": "2025-07",
+"ctx": 131072,
+"lic": "modified MIT",
+"attn": "mla",
+"grow": [
+61,
+576
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [
+"shared"
+],
+"lay": {
+"full": 61
+},
+"note": "DeepSeek-V3 with more experts and half the heads.",
+"total": 1026408209408,
+"active": 32861477888,
+"parts": {
+"vocab": 2348810240,
+"attention": 6169007104,
+"ffn": 3203923968,
+"other": 444416,
+"experts": 1014686023680
+},
+"layers": 61,
+"width": 7168,
+"heads": 64,
+"kv": 64,
+"experts": 384,
+"pick": 8,
+"vocab": 163840
+},
+{
+"id": "kimi-linear-48b",
+"name": "Kimi Linear 48B",
+"by": "Moonshot AI",
+"fam": "other",
+"date": "2025-10",
+"ctx": 1048576,
+"lic": "MIT",
+"attn": "mla",
+"grow": [
+6,
+576
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"nope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [
+"gate",
+"shared"
+],
+"lay": {
+"full": 6,
+"linear": 21
+},
+"note": "No position parts at all: the running summary keeps the order.",
+"total": 49133074464,
+"active": 3494852640,
+"parts": {
+"vocab": 754974720,
+"attention": 1004551200,
+"ffn": 263061504,
+"other": 64512,
+"experts": 47110422528
+},
+"layers": 27,
+"width": 2304,
+"heads": 32,
+"kv": 32,
+"experts": 256,
+"pick": 8,
+"vocab": 163840
+},
+{
+"id": "mimo-v2-flash",
+"name": "MiMo-V2 Flash",
+"by": "Xiaomi",
+"fam": "other",
+"date": "2025-12",
+"ctx": 262144,
+"lic": "MIT",
+"attn": "gqa",
+"grow": [
+9,
+1280
+],
+"slide": [
+39,
+1280,
+128
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [],
+"lay": {
+"full": 9,
+"window": 39
+},
+"note": "Four layers in five see only the last 128 words.",
+"total": 308778768832,
+"active": 15445924288,
+"parts": {
+"vocab": 1249902592,
+"attention": 4482861504,
+"ffn": 250609664,
+"other": 200704,
+"experts": 302795194368
+},
+"layers": 48,
+"width": 4096,
+"heads": 64,
+"kv": 4,
+"experts": 256,
+"pick": 8,
+"vocab": 152576
+},
+{
+"id": "hy3",
+"name": "Hy3 preview",
+"by": "Tencent",
+"fam": "other",
+"date": "2026-04",
+"ctx": 262144,
+"lic": "see model card",
+"attn": "gqa",
+"grow": [
+80,
+2048
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [
+"qknorm",
+"shared"
+],
+"lay": {
+"full": 80
+},
+"note": "A plain frame with 192 experts.",
+"total": 295033528320,
+"active": 20675715072,
+"parts": {
+"vocab": 989855744,
+"attention": 6040145920,
+"ffn": 1716781056,
+"other": 331776,
+"experts": 286286413824
+},
+"layers": 80,
+"width": 4096,
+"heads": 64,
+"kv": 8,
+"experts": 192,
+"pick": 8,
+"vocab": 120832
+},
+{
+"id": "step-3.7-flash",
+"name": "Step-3.7 Flash",
+"by": "StepFun",
+"fam": "other",
+"date": "2026-05",
+"ctx": 262144,
+"lic": "Apache 2.0",
+"attn": "gqa",
+"grow": [
+0,
+0
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "moe",
+"ln": false,
+"marks": [
+"gate",
+"qknorm",
+"senses",
+"shared"
+],
+"lay": {},
+"note": "288 small experts and a gate on every head.",
+"total": 197824847872,
+"active": 12856041472,
+"parts": {
+"senses": 1981014784,
+"vocab": 1055252480,
+"attention": 3409378560,
+"ffn": 1125384192,
+"other": 188416,
+"experts": 190253629440
+},
+"layers": 45,
+"width": 4096,
+"heads": 64,
+"kv": 8,
+"experts": 288,
+"pick": 8,
+"vocab": 128815
+},
+{
+"id": "inkling-2-small",
+"name": "Inkling 2 Small",
+"by": "Thinking Machines",
+"fam": "other",
+"date": "2026-11",
+"ctx": 1048576,
+"lic": "see model card",
+"attn": "gqa",
+"grow": [
+8,
+2048
+],
+"slide": [
+40,
+2048,
+1024
+],
+"pos": [
+"learned"
+],
+"spine": "attnres",
+"ff": "moe",
+"ln": false,
+"marks": [
+"conv",
+"senses"
+],
+"lay": {
+"full": 8,
+"window": 40
+},
+"note": "Learns distances and not places, and lets layers look back at layers.",
+"total": 594046172160,
+"active": 19208420352,
+"parts": {
+"vocab": 1848190464,
+"ffn": 86040576,
+"attention": 4715601408,
+"experts": 587068342272,
+"other": 304128,
+"senses": 327693312
+},
+"layers": 48,
+"width": 4608,
+"heads": 48,
+"kv": 8,
+"experts": 384,
+"pick": 8,
+"vocab": 201024
+},
+{
+"id": "mamba2-7b",
+"name": "Mamba-2 7B",
+"by": "CMU and Princeton",
+"fam": "other",
+"date": "2024-05",
+"ctx": 0,
+"lic": "Apache 2.0",
+"attn": "none",
+"grow": [
+0,
+0
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"nope"
+],
+"spine": "plain",
+"ff": "none",
+"ln": false,
+"marks": [],
+"lay": {
+"linear": 64
+},
+"note": "No attention. One fixed-size memory, updated word by word.",
+"total": 7285403648,
+"active": 7285403648,
+"parts": {
+"vocab": 268435456,
+"other": 266240,
+"state": 7016701952
+},
+"layers": 64,
+"width": 4096,
+"heads": null,
+"kv": null,
+"experts": null,
+"pick": null,
+"vocab": 32768
+},
+{
+"id": "vit-b16",
+"name": "ViT-B/16",
+"by": "Google",
+"fam": "sight",
+"date": "2020-10",
+"ctx": 197,
+"lic": "Apache 2.0",
+"attn": "mha",
+"grow": [
+0,
+0
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"learned"
+],
+"spine": "plain",
+"ff": "mlp",
+"ln": true,
+"marks": [
+"bias"
+],
+"lay": {
+"full": 12
+},
+"note": "A picture cut into 196 tiles and read like a sentence.",
+"total": 86389248,
+"active": 86389248,
+"parts": {
+"vocab": 742656,
+"attention": 28348416,
+"other": 628992,
+"ffn": 56669184
+},
+"layers": 12,
+"width": 768,
+"heads": 12,
+"kv": null,
+"experts": null,
+"pick": null,
+"vocab": null
+},
+{
+"id": "dinov2-g",
+"name": "DINOv2 ViT-g",
+"by": "Meta",
+"fam": "sight",
+"date": "2023-04",
+"ctx": 0,
+"lic": "Apache 2.0",
+"attn": "mha",
+"grow": [
+0,
+0
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"learned"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": true,
+"marks": [
+"bias"
+],
+"lay": {
+"full": 40
+},
+"note": "Learned to see from 142 million pictures without one label.",
+"total": 1134771200,
+"active": 1134771200,
+"parts": {
+"vocab": 1302528,
+"other": 371712,
+"attention": 377733120,
+"ffn": 755363840
+},
+"layers": 40,
+"width": 1536,
+"heads": 24,
+"kv": null,
+"experts": null,
+"pick": null,
+"vocab": null
+},
+{
+"id": "pi0.5",
+"name": "π0.5",
+"by": "Physical Intelligence",
+"fam": "sight",
+"date": "2025-04",
+"ctx": 0,
+"lic": "see repository",
+"attn": "gqa",
+"grow": [
+0,
+0
+],
+"slide": [
+0,
+0,
+0
+],
+"pos": [
+"rope"
+],
+"spine": "plain",
+"ff": "swiglu",
+"ln": false,
+"marks": [
+"senses"
+],
+"lay": {},
+"note": "Eyes and language in one tower, hands in another.",
+"total": 3353433872,
+"active": 3353433872,
+"parts": {
+"attention": 311519232,
+"ffn": 2040530944,
+"other": 59932704,
+"senses": 414803696,
+"vocab": 526647296
+},
+"layers": null,
+"width": null,
+"heads": null,
+"kv": null,
+"experts": null,
+"pick": null,
+"vocab": null
+}
+]

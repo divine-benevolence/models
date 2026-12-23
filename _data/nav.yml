@@ -1,0 +1,39 @@
+- part: Start here
+  line: 0
+  pages:
+    - { title: Home, url: / }
+    - { title: The Big Picture, url: /big_picture }
+    - { title: The Parts Chart, url: /parts_chart }
+- part: Reading the instructions
+  line: 1
+  pages:
+    - { n: 1, title: What is in the box, url: /00_whats_in_the_box }
+    - { n: 2, title: Attention, url: /attention_parts }
+    - { n: 3, title: Experts, url: /expert_parts }
+    - { n: 4, title: The frame, url: /frame_parts }
+- part: The kits
+  line: 2
+  pages:
+    - { n: 5, title: Llama and Muse, url: /02_Llama }
+    - { n: 6, title: Qwen, url: /01_Qwen }
+    - { n: 7, title: Gemma, url: /04_Gemma }
+    - { n: 8, title: DeepSeek, url: /03_DeepSeek }
+    - { n: 9, title: Mistral, url: /05_Mistral }
+    - { n: 10, title: Small kits, url: /06_small_kits }
+    - { n: 11, title: The rest of the shelf, url: /rest_of_the_shelf }
+- part: Kits that see and move
+  line: 3
+  pages:
+    - { n: 12, title: Vision transformers, url: /08_ViT }
+    - { n: 13, title: Giving language eyes, url: /vision_language }
+    - { n: 14, title: Alpamayo and robots, url: /07_Alpamayo }
+- part: Other box shapes
+  line: 4
+  pages:
+    - { n: 15, title: Beyond the transformer, url: /beyond_the_transformer }
+- part: At the back
+  line: 0
+  pages:
+    - { title: The workbench, url: /labs }
+    - { title: Glossary, url: /glossary }
+    - { title: Sources & Further Reading, url: /sources }

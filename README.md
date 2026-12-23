@@ -1,37 +1,36 @@
-# 🧠 Model Architectures — A Visual History
-
-> **Comprehensive documentation of LLM architecture evolution across generations.**
-> Each model family is traced from version 1 to the latest release with architecture diagrams, benchmark tables, and community perspectives — all sourced from official technical papers.
-
-[![GitHub Pages](https://img.shields.io/badge/View_on-GitHub_Pages-blue?style=for-the-badge&logo=github)](.)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-
 ---
-
-## 📚 Model Families
-
-| # | Model Family | Versions Covered | Status |
-|---|-------------|-----------------|--------|
-| 01 | [**Qwen**](01_Qwen.md) | 1 → 1.5 → 2 → 2.5 → 3 | ✅ Complete |
-| 02 | [**Llama**](02_Llama.md) | 1 → 2 → 3 → 3.1 → 3.2 → 3.3 → 4 | ✅ Complete |
-| 03 | DeepSeek | V1 → V2 → V3 → R1 | 🔜 Planned |
-| 04 | [**Gemma**](04_Gemma.md) | 1 → 2 → 3 → 4 | ✅ Complete |
-| 05 | Mistral | 7B → Mixtral → Large | 🔜 Planned |
-| 06 | Phi | 1 → 1.5 → 2 → 3 → 4 | 🔜 Planned |
-| 07 | [**Alpamayo**](07_Alpamayo.md) | R1 → 1.5 (VLA) | ✅ Complete |
-
+title: Home
+permalink: /
+scripts: [/assets/js/partschart.js]
 ---
+<section class="lid">
+<div class="lid-t">
+<h1>Some assembly required</h1>
+<i aria-hidden="true"></i>
+<div class="lid-r"><p>Fifty-eight open models, taken apart and weighed. See which parts Llama, Qwen, Gemma, DeepSeek and the others are made of, what each part is for, and who borrowed it from whom.</p>
+<div class="go2"><a href="{{ '/big_picture.html' | relative_url }}">Build one, step by step</a><a class="q" href="{{ '/parts_chart.html' | relative_url }}">Open the Parts Chart</a></div></div>
+</div>
+<div class="shelfrow" id="shelfrow" data-href="{{ '/parts_chart.html' | relative_url }}"></div>
+</section>
+<div class="idx">
+{% for p in site.data.nav %}{% if p.line > 0 %}<section class="l-{{ p.line }}"><h2>{{ p.part }}</h2>
+{% for it in p.pages %}{% assign u = it.url | append: ".html" %}{% assign pg = site.pages | where: "url", u | first %}<a href="{{ it.url | relative_url }}"><b>{{ it.n }}</b><span>{{ it.title }}</span><em>{{ pg.dek | split: ". " | first | remove: "." }}</em></a>
+{% endfor %}</section>{% endif %}{% endfor %}
+</div>
+<div class="prose" markdown="1">
 
-## 🎯 What's Inside Each Document
+## Where to begin
 
-Every model family document includes:
+**New to all this.** Take [the Big Picture](big_picture.md). It builds one model on screen and changes a part at each step. Then read chapters 1 to 4.
 
-- **Release timeline** with dates, paper links, and parameter counts
-- **Cross-version benchmark tables** sourced from official papers
-- **HTML+CSS architecture diagrams** showing what changed between versions
-- **10-point summaries** per version covering novel ideas and design decisions
-- **Model variant tables** (base, instruct, coder, math, MoE sizes)
-- **Community perspectives** and industry reception
-- **Full reference tables** linking to all papers, blogs, and repos
+**You know transformers and have been away for a year.** Read [DeepSeek](03_DeepSeek.md) and [Qwen](01_Qwen.md), then set the Parts Chart to “by date” and look at the right-hand edge.
 
----
+**You have to pick a model.** [Small kits](06_small_kits.md) has a lab that tells you what fits in your memory. The data sheets on the Parts Chart give sizes, licences and reading lengths.
+
+## What is on the shelf
+
+A kit is here when its architecture is public, so that a script can build it without its trained numbers and count the parameters. That leaves out Claude, GPT-5 and Gemini, whose makers do not publish their designs.
+
+This guide says how models are built. It does not rank them. For scores, see the [evals guide](https://divine-benevolence.github.io/evals/).
+
+</div>

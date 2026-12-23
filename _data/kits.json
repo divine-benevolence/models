@@ -1,0 +1,1712 @@
+{
+ "gpt2-xl": {
+  "type": "gpt2",
+  "total": 1557611200,
+  "active": 1557611200,
+  "parts": {
+   "vocab": 82049600,
+   "other": 310400,
+   "attention": 491827200,
+   "ffn": 983424000
+  },
+  "layers": 48,
+  "width": 1600,
+  "heads": 25,
+  "kv": null,
+  "experts": null,
+  "pick": null,
+  "vocab": 50257,
+  "window": null,
+  "head_dim": null,
+  "context": 1024,
+  "marks": [
+   "tied"
+  ],
+  "layer_types": {},
+  "said": 1.542
+ },
+ "llama-7b": {
+  "type": "llama",
+  "total": 6738415616,
+  "active": 6738415616,
+  "parts": {
+   "vocab": 262144000,
+   "attention": 2147614720,
+   "ffn": 4328521728,
+   "other": 135168
+  },
+  "layers": 32,
+  "width": 4096,
+  "heads": 32,
+  "kv": 32,
+  "experts": null,
+  "pick": null,
+  "vocab": 32000,
+  "window": null,
+  "head_dim": 128,
+  "context": 2048,
+  "marks": [],
+  "layer_types": {},
+  "said": 7
+ },
+ "llama-65b": {
+  "type": "llama",
+  "total": 65285660672,
+  "active": 65285660672,
+  "parts": {
+   "vocab": 524288000,
+   "attention": 21475491840,
+   "ffn": 43285217280,
+   "other": 663552
+  },
+  "layers": 80,
+  "width": 8192,
+  "heads": 64,
+  "kv": 64,
+  "experts": null,
+  "pick": null,
+  "vocab": 32000,
+  "window": null,
+  "head_dim": 128,
+  "context": 2048,
+  "marks": [],
+  "layer_types": {},
+  "said": 65
+ },
+ "llama2-70b": {
+  "type": "llama",
+  "total": 68976648192,
+  "active": 68976648192,
+  "parts": {
+   "vocab": 524288000,
+   "attention": 12080250880,
+   "ffn": 56371445760,
+   "other": 663552
+  },
+  "layers": 80,
+  "width": 8192,
+  "heads": 64,
+  "kv": 8,
+  "experts": null,
+  "pick": null,
+  "vocab": 32000,
+  "window": null,
+  "head_dim": 128,
+  "context": 2048,
+  "marks": [],
+  "layer_types": {},
+  "said": 70
+ },
+ "llama3-8b": {
+  "type": "llama",
+  "total": 8030261248,
+  "active": 8030261248,
+  "parts": {
+   "vocab": 1050673152,
+   "attention": 1342308352,
+   "ffn": 5637144576,
+   "other": 135168
+  },
+  "layers": 32,
+  "width": 4096,
+  "heads": 32,
+  "kv": 8,
+  "experts": null,
+  "pick": null,
+  "vocab": 128256,
+  "window": null,
+  "head_dim": 128,
+  "context": 2048,
+  "marks": [],
+  "layer_types": {},
+  "said": 8
+ },
+ "llama3.1-70b": {
+  "type": "llama",
+  "total": 70553706496,
+  "active": 70553706496,
+  "parts": {
+   "vocab": 2101346304,
+   "attention": 12080250880,
+   "ffn": 56371445760,
+   "other": 663552
+  },
+  "layers": 80,
+  "width": 8192,
+  "heads": 64,
+  "kv": 8,
+  "experts": null,
+  "pick": null,
+  "vocab": 128256,
+  "window": null,
+  "head_dim": 128,
+  "context": 2048,
+  "marks": [],
+  "layer_types": {},
+  "said": 70
+ },
+ "llama3.1-405b": {
+  "type": "llama",
+  "total": 405853388800,
+  "active": 405853388800,
+  "parts": {
+   "vocab": 4202692608,
+   "attention": 71875657728,
+   "ffn": 329772957696,
+   "other": 2080768
+  },
+  "layers": 126,
+  "width": 16384,
+  "heads": 128,
+  "kv": 8,
+  "experts": null,
+  "pick": null,
+  "vocab": 128256,
+  "window": null,
+  "head_dim": 128,
+  "context": 2048,
+  "marks": [],
+  "layer_types": {},
+  "said": 405
+ },
+ "llama3.2-1b": {
+  "type": "llama",
+  "total": 1235814400,
+  "active": 1235814400,
+  "parts": {
+   "vocab": 262668288,
+   "attention": 167804928,
+   "ffn": 805306368,
+   "other": 34816
+  },
+  "layers": 16,
+  "width": 2048,
+  "heads": 32,
+  "kv": 8,
+  "experts": null,
+  "pick": null,
+  "vocab": 128256,
+  "window": null,
+  "head_dim": 64,
+  "context": 2048,
+  "marks": [
+   "tied"
+  ],
+  "layer_types": {},
+  "said": 1.23
+ },
+ "llama3.2-3b": {
+  "type": "llama",
+  "total": 3212749824,
+  "active": 3212749824,
+  "parts": {
+   "vocab": 394002432,
+   "attention": 704729088,
+   "ffn": 2113929216,
+   "other": 89088
+  },
+  "layers": 28,
+  "width": 3072,
+  "heads": 24,
+  "kv": 8,
+  "experts": null,
+  "pick": null,
+  "vocab": 128256,
+  "window": null,
+  "head_dim": 128,
+  "context": 2048,
+  "marks": [
+   "tied"
+  ],
+  "layer_types": {},
+  "said": 3.21
+ },
+ "llama4-scout": {
+  "type": "llama4",
+  "total": 107769861120,
+  "active": 17172894720,
+  "parts": {
+   "vocab": 2068971520,
+   "attention": 3020144640,
+   "experts": 96636764160,
+   "ffn": 6043729920,
+   "other": 250880
+  },
+  "layers": 48,
+  "width": 5120,
+  "heads": 40,
+  "kv": 8,
+  "experts": 16,
+  "pick": 1,
+  "vocab": 202048,
+  "window": null,
+  "head_dim": 128,
+  "context": 131072,
+  "marks": [
+   "experts",
+   "shared"
+  ],
+  "layer_types": {
+   "chunked_attention": 36,
+   "full_attention": 12
+  },
+  "said": 109
+ },
+ "llama4-maverick": {
+  "type": "llama4",
+  "total": 400711848960,
+  "active": 17184691200,
+  "parts": {
+   "vocab": 2068971520,
+   "attention": 3020144640,
+   "ffn": 9075425280,
+   "other": 250880,
+   "experts": 386547056640
+  },
+  "layers": 48,
+  "width": 5120,
+  "heads": 40,
+  "kv": 8,
+  "experts": 128,
+  "pick": 1,
+  "vocab": 202048,
+  "window": null,
+  "head_dim": 128,
+  "context": 131072,
+  "marks": [
+   "experts",
+   "shared"
+  ],
+  "layer_types": {
+   "chunked_attention": 36,
+   "full_attention": 12
+  },
+  "said": 400
+ },
+ "muse-glimmer": {
+  "type": "muse_glimmer",
+  "total": 29776626688,
+  "active": 29776626688,
+  "parts": {
+   "senses": 1921845760,
+   "vocab": 2689662976,
+   "attention": 4430579712,
+   "ffn": 20733493248,
+   "other": 1044992
+  },
+  "layers": 52,
+  "width": 6656,
+  "heads": 32,
+  "kv": 2,
+  "experts": null,
+  "pick": null,
+  "vocab": 202048,
+  "window": 2048,
+  "head_dim": 128,
+  "context": 131072,
+  "marks": [
+   "sandwich",
+   "gate",
+   "senses"
+  ],
+  "layer_types": {
+   "sliding_attention": 39,
+   "full_attention": 13
+  },
+  "said": 29.6
+ },
+ "muse-spark-open": {
+  "type": "muse_spark",
+  "total": 822036513792,
+  "active": 44105875968,
+  "parts": {
+   "senses": 2045977600,
+   "vocab": 3310354432,
+   "attention": 13522944000,
+   "ffn": 130023424,
+   "experts": 803025174528,
+   "other": 2039808
+  },
+  "layers": 62,
+  "width": 8192,
+  "heads": 128,
+  "kv": 16,
+  "experts": 256,
+  "pick": 8,
+  "vocab": 202048,
+  "window": 2048,
+  "head_dim": 64,
+  "context": 1048576,
+  "marks": [
+   "sandwich",
+   "gate",
+   "experts",
+   "senses"
+  ],
+  "layer_types": {
+   "sliding_attention": 46,
+   "full_attention": 16
+  },
+  "said": 816
+ },
+ "qwen2-7b": {
+  "type": "qwen2",
+  "total": 7615616512,
+  "active": 7615616512,
+  "parts": {
+   "vocab": 1089994752,
+   "attention": 822312960,
+   "ffn": 5703204864,
+   "other": 103936
+  },
+  "layers": 28,
+  "width": 3584,
+  "heads": 28,
+  "kv": 4,
+  "experts": null,
+  "pick": null,
+  "vocab": 152064,
+  "window": null,
+  "head_dim": null,
+  "context": 32768,
+  "marks": [
+   "bias"
+  ],
+  "layer_types": {
+   "full_attention": 28
+  },
+  "said": 7.6
+ },
+ "qwen2.5-72b": {
+  "type": "qwen2",
+  "total": 72706203648,
+  "active": 72706203648,
+  "parts": {
+   "vocab": 2491416576,
+   "attention": 12081070080,
+   "ffn": 58133053440,
+   "other": 663552
+  },
+  "layers": 80,
+  "width": 8192,
+  "heads": 64,
+  "kv": 8,
+  "experts": null,
+  "pick": null,
+  "vocab": 152064,
+  "window": null,
+  "head_dim": null,
+  "context": 32768,
+  "marks": [
+   "bias"
+  ],
+  "layer_types": {
+   "full_attention": 80
+  },
+  "said": 72.7
+ },
+ "qwen3-8b": {
+  "type": "qwen3",
+  "total": 8190735360,
+  "active": 8190735360,
+  "parts": {
+   "vocab": 1244659712,
+   "attention": 1510106112,
+   "ffn": 5435817984,
+   "other": 151552
+  },
+  "layers": 36,
+  "width": 4096,
+  "heads": 32,
+  "kv": 8,
+  "experts": null,
+  "pick": null,
+  "vocab": 151936,
+  "window": null,
+  "head_dim": 128,
+  "context": 32768,
+  "marks": [
+   "qknorm"
+  ],
+  "layer_types": {
+   "full_attention": 36
+  },
+  "said": 8.2
+ },
+ "qwen3-32b": {
+  "type": "qwen3",
+  "total": 32762123264,
+  "active": 32762123264,
+  "parts": {
+   "vocab": 1555824640,
+   "attention": 6040141824,
+   "ffn": 25165824000,
+   "other": 332800
+  },
+  "layers": 64,
+  "width": 5120,
+  "heads": 64,
+  "kv": 8,
+  "experts": null,
+  "pick": null,
+  "vocab": 151936,
+  "window": null,
+  "head_dim": 128,
+  "context": 32768,
+  "marks": [
+   "qknorm"
+  ],
+  "layer_types": {
+   "full_attention": 64
+  },
+  "said": 32.8
+ },
+ "qwen3-235b": {
+  "type": "qwen3_moe",
+  "total": 235093634560,
+  "active": 22190763520,
+  "parts": {
+   "vocab": 1244659712,
+   "attention": 6702906880,
+   "experts": 227096395776,
+   "ffn": 49283072,
+   "other": 389120
+  },
+  "layers": 94,
+  "width": 4096,
+  "heads": 64,
+  "kv": 4,
+  "experts": 128,
+  "pick": 8,
+  "vocab": 151936,
+  "window": null,
+  "head_dim": 128,
+  "context": 32768,
+  "marks": [
+   "qknorm",
+   "experts"
+  ],
+  "layer_types": {},
+  "said": 235
+ },
+ "qwen3-next-80b": {
+  "type": "qwen3_next",
+  "total": 79674391296,
+  "active": 3874929408,
+  "parts": {
+   "vocab": 622329856,
+   "state": 1213864704,
+   "ffn": 201424896,
+   "experts": 77309411328,
+   "other": 100352,
+   "attention": 327260160
+  },
+  "layers": 48,
+  "width": 2048,
+  "heads": 16,
+  "kv": 2,
+  "experts": 512,
+  "pick": 10,
+  "vocab": 151936,
+  "window": null,
+  "head_dim": 256,
+  "context": 32768,
+  "marks": [
+   "qknorm",
+   "linear",
+   "experts",
+   "shared"
+  ],
+  "layer_types": {
+   "linear_attention": 36,
+   "full_attention": 12
+  },
+  "said": 80
+ },
+ "qwen3.5-9b": {
+  "type": "qwen3_5",
+  "total": 9407453936,
+  "active": 9407453936,
+  "parts": {
+   "senses": 453650672,
+   "vocab": 2034237440,
+   "state": 1617695232,
+   "ffn": 4831838208,
+   "other": 135168,
+   "attention": 469897216
+  },
+  "layers": 32,
+  "width": 4096,
+  "heads": 16,
+  "kv": 4,
+  "experts": null,
+  "pick": null,
+  "vocab": 248320,
+  "window": null,
+  "head_dim": 256,
+  "context": 32768,
+  "marks": [
+   "qknorm",
+   "linear",
+   "senses"
+  ],
+  "layer_types": {
+   "linear_attention": 24,
+   "full_attention": 8
+  },
+  "said": 9
+ },
+ "qwen3.5-35b": {
+  "type": "qwen3_5_moe",
+  "total": 35114261360,
+  "active": 3908639600,
+  "parts": {
+   "senses": 453650672,
+   "vocab": 1017118720,
+   "state": 1011553920,
+   "ffn": 146882560,
+   "experts": 32212254720,
+   "other": 83968,
+   "attention": 272716800
+  },
+  "layers": 40,
+  "width": 2048,
+  "heads": 16,
+  "kv": 2,
+  "experts": 256,
+  "pick": 8,
+  "vocab": 248320,
+  "window": null,
+  "head_dim": 256,
+  "context": 32768,
+  "marks": [
+   "qknorm",
+   "linear",
+   "experts",
+   "shared",
+   "senses"
+  ],
+  "layer_types": {
+   "linear_attention": 30,
+   "full_attention": 10
+  },
+  "said": 35
+ },
+ "qwen4-35b": {
+  "type": "qwen4_moe",
+  "total": 56051835248,
+  "active": 4355572080,
+  "parts": {
+   "senses": 446571248,
+   "vocab": 1017118720,
+   "state": 1016804992,
+   "ffn": 358236160,
+   "experts": 32212254720,
+   "attention": 510208000,
+   "lookup": 20490641408
+  },
+  "layers": 40,
+  "width": 2048,
+  "heads": 16,
+  "kv": 2,
+  "experts": 256,
+  "pick": 8,
+  "vocab": 248320,
+  "window": null,
+  "head_dim": 256,
+  "context": 32768,
+  "marks": [
+   "qknorm",
+   "indexer",
+   "hyper",
+   "linear",
+   "conv",
+   "lookup",
+   "experts",
+   "shared",
+   "senses"
+  ],
+  "layer_types": {
+   "linear_attention": 30,
+   "indexed_attention": 10
+  },
+  "said": 56
+ },
+ "gemma-7b": {
+  "type": "gemma",
+  "total": 8537680896,
+  "active": 8537680896,
+  "parts": {
+   "vocab": 786432000,
+   "attention": 1409372160,
+   "ffn": 6341787648,
+   "other": 89088
+  },
+  "layers": 28,
+  "width": 3072,
+  "heads": 16,
+  "kv": 16,
+  "experts": null,
+  "pick": null,
+  "vocab": 256000,
+  "window": null,
+  "head_dim": 256,
+  "context": 8192,
+  "marks": [
+   "tied"
+  ],
+  "layer_types": {},
+  "said": 8.5
+ },
+ "gemma2-27b": {
+  "type": "gemma2",
+  "total": 27227128320,
+  "active": 27227128320,
+  "parts": {
+   "vocab": 1179648000,
+   "attention": 2604874752,
+   "ffn": 23441965056,
+   "other": 640512
+  },
+  "layers": 46,
+  "width": 4608,
+  "heads": 32,
+  "kv": 16,
+  "experts": null,
+  "pick": null,
+  "vocab": 256000,
+  "window": 4096,
+  "head_dim": 128,
+  "context": 8192,
+  "marks": [
+   "sandwich",
+   "tied"
+  ],
+  "layer_types": {
+   "sliding_attention": 23,
+   "full_attention": 23
+  },
+  "said": 27.2
+ },
+ "gemma3-27b": {
+  "type": "gemma3",
+  "total": 27447644992,
+  "active": 27447644992,
+  "parts": {
+   "senses": 438298688,
+   "vocab": 1409630208,
+   "attention": 4096087040,
+   "ffn": 21502623744,
+   "other": 1005312
+  },
+  "layers": 62,
+  "width": 5376,
+  "heads": 32,
+  "kv": 16,
+  "experts": null,
+  "pick": null,
+  "vocab": 262208,
+  "window": 4096,
+  "head_dim": 128,
+  "context": 131072,
+  "marks": [
+   "qknorm",
+   "sandwich",
+   "tied",
+   "senses"
+  ],
+  "layer_types": {
+   "sliding_attention": 52,
+   "full_attention": 10
+  },
+  "said": 27.4
+ },
+ "gemma4-e2b": {
+  "type": "gemma4",
+  "total": 4628569344,
+  "active": 2238417408,
+  "parts": {
+   "vocab": 402653184,
+   "attention": 278466048,
+   "ffn": 1557135360,
+   "other": 162816,
+   "lookup": 2390151936
+  },
+  "layers": 35,
+  "width": 1536,
+  "heads": 8,
+  "kv": 1,
+  "experts": null,
+  "pick": null,
+  "vocab": 262144,
+  "window": 512,
+  "head_dim": 256,
+  "context": 131072,
+  "marks": [
+   "qknorm",
+   "sandwich",
+   "lookup",
+   "tied"
+  ],
+  "layer_types": {
+   "sliding_attention": 28,
+   "full_attention": 7
+  },
+  "said": null
+ },
+ "gemma4-31b": {
+  "type": "gemma4",
+  "total": 30697345280,
+  "active": 30697345280,
+  "parts": {
+   "vocab": 1409286144,
+   "attention": 8478095360,
+   "ffn": 20808990720,
+   "other": 973056
+  },
+  "layers": 60,
+  "width": 5376,
+  "heads": 32,
+  "kv": 16,
+  "experts": null,
+  "pick": null,
+  "vocab": 262144,
+  "window": 1024,
+  "head_dim": 256,
+  "context": 131072,
+  "marks": [
+   "qknorm",
+   "sandwich",
+   "tied"
+  ],
+  "layer_types": {
+   "sliding_attention": 50,
+   "full_attention": 10
+  },
+  "said": 31
+ },
+ "gemma4-26b": {
+  "type": "gemma4",
+  "total": 25233141760,
+  "active": 3822526960,
+  "parts": {
+   "vocab": 738197504,
+   "attention": 1110282240,
+   "ffn": 535265280,
+   "other": 11407616,
+   "experts": 22837989120
+  },
+  "layers": 30,
+  "width": 2816,
+  "heads": 16,
+  "kv": 8,
+  "experts": 128,
+  "pick": 8,
+  "vocab": 262144,
+  "window": 1024,
+  "head_dim": 256,
+  "context": 131072,
+  "marks": [
+   "qknorm",
+   "sandwich",
+   "experts",
+   "tied"
+  ],
+  "layer_types": {
+   "sliding_attention": 25,
+   "full_attention": 5
+  },
+  "said": 26
+ },
+ "deepseek-v2": {
+  "type": "deepseek_v2",
+  "total": 235741434880,
+  "active": 21375800320,
+  "parts": {
+   "vocab": 1048576000,
+   "attention": 8953958400,
+   "ffn": 3021045760,
+   "other": 312320,
+   "experts": 222717542400
+  },
+  "layers": 60,
+  "width": 5120,
+  "heads": 128,
+  "kv": 128,
+  "experts": 160,
+  "pick": 6,
+  "vocab": 102400,
+  "window": null,
+  "head_dim": 64,
+  "context": 2048,
+  "marks": [
+   "latent",
+   "experts",
+   "shared"
+  ],
+  "layer_types": {},
+  "said": 236
+ },
+ "deepseek-v3": {
+  "type": "deepseek_v3",
+  "total": 671026404352,
+  "active": 37552282624,
+  "parts": {
+   "vocab": 1853358080,
+   "attention": 11413984256,
+   "ffn": 3849846784,
+   "other": 444416,
+   "experts": 653908770816
+  },
+  "layers": 61,
+  "width": 7168,
+  "heads": 128,
+  "kv": 128,
+  "experts": 256,
+  "pick": 8,
+  "vocab": 129280,
+  "window": null,
+  "head_dim": 64,
+  "context": 4096,
+  "marks": [
+   "latent",
+   "experts",
+   "shared"
+  ],
+  "layer_types": {},
+  "said": 671
+ },
+ "deepseek-v3.2": {
+  "type": "deepseek_v32",
+  "total": 671877929216,
+  "active": 38403807488,
+  "parts": {
+   "vocab": 1853358080,
+   "attention": 12265509120,
+   "ffn": 3849846784,
+   "other": 444416,
+   "experts": 653908770816
+  },
+  "layers": 61,
+  "width": 7168,
+  "heads": 128,
+  "kv": 128,
+  "experts": 256,
+  "pick": 8,
+  "vocab": 129280,
+  "window": null,
+  "head_dim": 64,
+  "context": 163840,
+  "marks": [
+   "qknorm",
+   "latent",
+   "indexer",
+   "experts",
+   "shared"
+  ],
+  "layer_types": {
+   "indexed_attention": 61
+  },
+  "said": 671
+ },
+ "deepseek-v4-flash": {
+  "type": "deepseek_v4",
+  "total": 284325869015,
+  "active": 13793261015,
+  "parts": {
+   "vocab": 1059061760,
+   "attention": 5097042249,
+   "ffn": 1144128649,
+   "experts": 277025390592,
+   "other": 245765
+  },
+  "layers": 43,
+  "width": 4096,
+  "heads": 64,
+  "kv": 1,
+  "experts": 256,
+  "pick": 6,
+  "vocab": 129280,
+  "window": 128,
+  "head_dim": 512,
+  "context": 1048576,
+  "marks": [
+   "indexer",
+   "hyper",
+   "experts",
+   "shared"
+  ],
+  "layer_types": {
+   "heavily_compressed_attention": 23,
+   "compressed_sparse_attention": 20
+  },
+  "said": 284
+ },
+ "deepseek-v4-pro": {
+  "type": "deepseek_v4",
+  "total": 1572973188067,
+  "active": 49755067363,
+  "parts": {
+   "vocab": 1853358080,
+   "attention": 19483526511,
+   "ffn": 4239558255,
+   "experts": 1547396186112,
+   "other": 559109
+  },
+  "layers": 61,
+  "width": 7168,
+  "heads": 128,
+  "kv": 1,
+  "experts": 384,
+  "pick": 6,
+  "vocab": 129280,
+  "window": 128,
+  "head_dim": 512,
+  "context": 1048576,
+  "marks": [
+   "indexer",
+   "hyper",
+   "experts",
+   "shared"
+  ],
+  "layer_types": {
+   "heavily_compressed_attention": 32,
+   "compressed_sparse_attention": 29
+  },
+  "said": 1600
+ },
+ "mistral-7b": {
+  "type": "mistral",
+  "total": 7241732096,
+  "active": 7241732096,
+  "parts": {
+   "vocab": 262144000,
+   "attention": 1342308352,
+   "ffn": 5637144576,
+   "other": 135168
+  },
+  "layers": 32,
+  "width": 4096,
+  "heads": 32,
+  "kv": 8,
+  "experts": null,
+  "pick": null,
+  "vocab": 32000,
+  "window": 4096,
+  "head_dim": 128,
+  "context": 131072,
+  "marks": [],
+  "layer_types": {},
+  "said": 7.3
+ },
+ "mixtral-8x7b": {
+  "type": "mixtral",
+  "total": 46702792704,
+  "active": 12879925248,
+  "parts": {
+   "vocab": 262144000,
+   "attention": 1342308352,
+   "ffn": 1048576,
+   "experts": 45097156608,
+   "other": 135168
+  },
+  "layers": 32,
+  "width": 4096,
+  "heads": 32,
+  "kv": 8,
+  "experts": 8,
+  "pick": 2,
+  "vocab": 32000,
+  "window": null,
+  "head_dim": null,
+  "context": 131072,
+  "marks": [
+   "experts"
+  ],
+  "layer_types": {},
+  "said": 46.7
+ },
+ "mixtral-8x22b": {
+  "type": "mixtral",
+  "total": 140630071296,
+  "active": 39161468928,
+  "parts": {
+   "vocab": 402653184,
+   "attention": 4932845568,
+   "ffn": 2752512,
+   "experts": 135291469824,
+   "other": 350208
+  },
+  "layers": 56,
+  "width": 6144,
+  "heads": 48,
+  "kv": 8,
+  "experts": 8,
+  "pick": 2,
+  "vocab": 32768,
+  "window": null,
+  "head_dim": null,
+  "context": 131072,
+  "marks": [
+   "experts"
+  ],
+  "layer_types": {},
+  "said": 141
+ },
+ "mistral-small-4": {
+  "type": "mistral4",
+  "total": 118972826624,
+  "active": 6632588288,
+  "parts": {
+   "vocab": 1073741824,
+   "attention": 1009972224,
+   "experts": 115964116992,
+   "ffn": 924844032,
+   "other": 151552
+  },
+  "layers": 36,
+  "width": 4096,
+  "heads": 32,
+  "kv": 32,
+  "experts": 128,
+  "pick": 4,
+  "vocab": 131072,
+  "window": null,
+  "head_dim": 128,
+  "context": 1048576,
+  "marks": [
+   "latent",
+   "experts",
+   "shared"
+  ],
+  "layer_types": {},
+  "said": 119
+ },
+ "mistral-large-4": {
+  "type": "mistral_large4",
+  "total": 1051822421536,
+  "active": 54802806304,
+  "parts": {
+   "senses": 1704218624,
+   "vocab": 2516582400,
+   "attention": 9870331392,
+   "ffn": 8549302272,
+   "other": 448544,
+   "experts": 1029181538304
+  },
+  "layers": 72,
+  "width": 6144,
+  "heads": 64,
+  "kv": 64,
+  "experts": 128,
+  "pick": 4,
+  "vocab": 204800,
+  "window": null,
+  "head_dim": 64,
+  "context": 1048576,
+  "marks": [
+   "qknorm",
+   "latent",
+   "indexer",
+   "experts",
+   "shared",
+   "senses"
+  ],
+  "layer_types": {
+   "indexed_attention": 72
+  },
+  "said": 1050
+ },
+ "phi-2": {
+  "type": "phi",
+  "total": 2779683840,
+  "active": 2779683840,
+  "parts": {
+   "vocab": 262195200,
+   "attention": 839188480,
+   "ffn": 1678131200,
+   "other": 168960
+  },
+  "layers": 32,
+  "width": 2560,
+  "heads": 32,
+  "kv": 32,
+  "experts": null,
+  "pick": null,
+  "vocab": 51200,
+  "window": null,
+  "head_dim": null,
+  "context": 2048,
+  "marks": [
+   "bias"
+  ],
+  "layer_types": {},
+  "said": 2.7
+ },
+ "phi-3-mini": {
+  "type": "phi3",
+  "total": 3821079552,
+  "active": 3821079552,
+  "parts": {
+   "vocab": 197001216,
+   "attention": 1208057856,
+   "ffn": 2415919104,
+   "other": 101376
+  },
+  "layers": 32,
+  "width": 3072,
+  "heads": 32,
+  "kv": 32,
+  "experts": null,
+  "pick": null,
+  "vocab": 32064,
+  "window": null,
+  "head_dim": null,
+  "context": 4096,
+  "marks": [],
+  "layer_types": {},
+  "said": 3.8
+ },
+ "phi-4": {
+  "type": "phi3",
+  "total": 14659507200,
+  "active": 14659507200,
+  "parts": {
+   "vocab": 1027604480,
+   "attention": 2621644800,
+   "ffn": 11010048000,
+   "other": 209920
+  },
+  "layers": 40,
+  "width": 5120,
+  "heads": 40,
+  "kv": 10,
+  "experts": null,
+  "pick": null,
+  "vocab": 100352,
+  "window": null,
+  "head_dim": null,
+  "context": 4096,
+  "marks": [],
+  "layer_types": {},
+  "said": 14.7
+ },
+ "smollm3-3b": {
+  "type": "smollm3",
+  "total": 3075098624,
+  "active": 3075098624,
+  "parts": {
+   "vocab": 262668288,
+   "attention": 377561088,
+   "ffn": 2434793472,
+   "other": 75776
+  },
+  "layers": 36,
+  "width": 2048,
+  "heads": 16,
+  "kv": 4,
+  "experts": null,
+  "pick": null,
+  "vocab": 128256,
+  "window": null,
+  "head_dim": null,
+  "context": 32768,
+  "marks": [
+   "tied"
+  ],
+  "layer_types": {
+   "full_attention": 36
+  },
+  "said": 3
+ },
+ "lfm3-1.7b": {
+  "type": "lfm3",
+  "total": 1728801536,
+  "active": 1728801536,
+  "parts": {
+   "vocab": 262146048,
+   "state": 218290176,
+   "ffn": 1132560384,
+   "other": 98304,
+   "attention": 115706624
+  },
+  "layers": 24,
+  "width": 2048,
+  "heads": 16,
+  "kv": 4,
+  "experts": null,
+  "pick": null,
+  "vocab": 128000,
+  "window": 256,
+  "head_dim": 128,
+  "context": 128000,
+  "marks": [
+   "qknorm",
+   "sandwich",
+   "gate",
+   "conv",
+   "tied"
+  ],
+  "layer_types": {
+   "conv": 13,
+   "full_attention": 6,
+   "sliding_attention": 5
+  },
+  "said": 1.7
+ },
+ "gpt-oss-20b": {
+  "type": "gpt_oss",
+  "total": 20914757184,
+  "active": 4187440704,
+  "parts": {
+   "vocab": 1158266880,
+   "attention": 637272576,
+   "ffn": 2212608,
+   "experts": 19116933120,
+   "other": 72000
+  },
+  "layers": 24,
+  "width": 2880,
+  "heads": 64,
+  "kv": 8,
+  "experts": 32,
+  "pick": 4,
+  "vocab": 201088,
+  "window": 128,
+  "head_dim": 64,
+  "context": 131072,
+  "marks": [
+   "experts",
+   "bias"
+  ],
+  "layer_types": {
+   "sliding_attention": 12,
+   "full_attention": 12
+  },
+  "said": 21
+ },
+ "gpt-oss-120b": {
+  "type": "gpt_oss",
+  "total": 116829156672,
+  "active": 5711982912,
+  "parts": {
+   "vocab": 1158266880,
+   "attention": 955908864,
+   "ffn": 13275648,
+   "experts": 114701598720,
+   "other": 106560
+  },
+  "layers": 36,
+  "width": 2880,
+  "heads": 64,
+  "kv": 8,
+  "experts": 128,
+  "pick": 4,
+  "vocab": 201088,
+  "window": 128,
+  "head_dim": 64,
+  "context": 131072,
+  "marks": [
+   "experts",
+   "bias"
+  ],
+  "layer_types": {
+   "sliding_attention": 18,
+   "full_attention": 18
+  },
+  "said": 117
+ },
+ "glm-5": {
+  "type": "glm_moe_dsa",
+  "total": 743911199232,
+  "active": 41784709632,
+  "parts": {
+   "vocab": 1903165440,
+   "attention": 13603219968,
+   "ffn": 3628597248,
+   "other": 485376,
+   "experts": 724775731200
+  },
+  "layers": 78,
+  "width": 6144,
+  "heads": 64,
+  "kv": 64,
+  "experts": 256,
+  "pick": 8,
+  "vocab": 154880,
+  "window": null,
+  "head_dim": 64,
+  "context": 202752,
+  "marks": [
+   "qknorm",
+   "latent",
+   "indexer",
+   "experts",
+   "shared"
+  ],
+  "layer_types": {
+   "indexed_attention": 78
+  },
+  "said": 744
+ },
+ "glm-5.3-flash": {
+  "type": "glm5_next",
+  "total": 313786889214,
+  "active": 17836798974,
+  "parts": {
+   "senses": 460072448,
+   "vocab": 1268776960,
+   "attention": 6074853695,
+   "ffn": 1577190591,
+   "other": 188416,
+   "experts": 304405807104
+  },
+  "layers": 45,
+  "width": 4096,
+  "heads": 64,
+  "kv": 64,
+  "experts": 288,
+  "pick": 8,
+  "vocab": 154880,
+  "window": null,
+  "head_dim": 0,
+  "context": 1048576,
+  "marks": [
+   "qknorm",
+   "latent",
+   "indexer",
+   "hyper",
+   "gate",
+   "experts",
+   "shared",
+   "senses"
+  ],
+  "layer_types": {
+   "linear_attention": 34,
+   "indexed_attention": 11
+  },
+  "said": 320
+ },
+ "minimax-m2": {
+  "type": "minimax_m2",
+  "total": 228689748992,
+  "active": 11030537216,
+  "parts": {
+   "vocab": 1229193216,
+   "attention": 2731126784,
+   "ffn": 48758784,
+   "experts": 224680476672,
+   "other": 193536
+  },
+  "layers": 62,
+  "width": 3072,
+  "heads": 48,
+  "kv": 8,
+  "experts": 256,
+  "pick": 8,
+  "vocab": 200064,
+  "window": null,
+  "head_dim": 128,
+  "context": 196608,
+  "marks": [
+   "qknorm",
+   "experts"
+  ],
+  "layer_types": {},
+  "said": 230
+ },
+ "kimi-k2": {
+  "type": "deepseek_v3",
+  "total": 1026408209408,
+  "active": 32861477888,
+  "parts": {
+   "vocab": 2348810240,
+   "attention": 6169007104,
+   "ffn": 3203923968,
+   "other": 444416,
+   "experts": 1014686023680
+  },
+  "layers": 61,
+  "width": 7168,
+  "heads": 64,
+  "kv": 64,
+  "experts": 384,
+  "pick": 8,
+  "vocab": 163840,
+  "window": null,
+  "head_dim": 64,
+  "context": 4096,
+  "marks": [
+   "latent",
+   "experts",
+   "shared"
+  ],
+  "layer_types": {},
+  "said": 1026
+ },
+ "kimi-linear-48b": {
+  "type": "kimi_linear",
+  "total": 49133074464,
+  "active": 3494852640,
+  "parts": {
+   "vocab": 754974720,
+   "attention": 1004551200,
+   "ffn": 263061504,
+   "other": 64512,
+   "experts": 47110422528
+  },
+  "layers": 27,
+  "width": 2304,
+  "heads": 32,
+  "kv": 32,
+  "experts": 256,
+  "pick": 8,
+  "vocab": 163840,
+  "window": null,
+  "head_dim": 64,
+  "context": 1048576,
+  "marks": [
+   "latent",
+   "gate",
+   "experts",
+   "shared"
+  ],
+  "layer_types": {
+   "linear_attention": 21,
+   "full_attention": 6
+  },
+  "said": 48
+ },
+ "mimo-v2-flash": {
+  "type": "mimo_v2_flash",
+  "total": 308778768832,
+  "active": 15445924288,
+  "parts": {
+   "vocab": 1249902592,
+   "attention": 4482861504,
+   "ffn": 250609664,
+   "other": 200704,
+   "experts": 302795194368
+  },
+  "layers": 48,
+  "width": 4096,
+  "heads": 64,
+  "kv": 4,
+  "experts": 256,
+  "pick": 8,
+  "vocab": 152576,
+  "window": 129,
+  "head_dim": 192,
+  "context": 131072,
+  "marks": [
+   "experts"
+  ],
+  "layer_types": {
+   "full_attention": 9,
+   "sliding_attention": 39
+  },
+  "said": 309
+ },
+ "hy3": {
+  "type": "hy_v3",
+  "total": 295033528320,
+  "active": 20675715072,
+  "parts": {
+   "vocab": 989855744,
+   "attention": 6040145920,
+   "ffn": 1716781056,
+   "other": 331776,
+   "experts": 286286413824
+  },
+  "layers": 80,
+  "width": 4096,
+  "heads": 64,
+  "kv": 8,
+  "experts": 192,
+  "pick": 8,
+  "vocab": 120832,
+  "window": null,
+  "head_dim": 128,
+  "context": 131072,
+  "marks": [
+   "qknorm",
+   "experts",
+   "shared"
+  ],
+  "layer_types": {},
+  "said": 295
+ },
+ "step-3.7-flash": {
+  "type": "step3p7",
+  "total": 197824847872,
+  "active": 12856041472,
+  "parts": {
+   "senses": 1981014784,
+   "vocab": 1055252480,
+   "attention": 3409378560,
+   "ffn": 1125384192,
+   "other": 188416,
+   "experts": 190253629440
+  },
+  "layers": 45,
+  "width": 4096,
+  "heads": 64,
+  "kv": 8,
+  "experts": 288,
+  "pick": 8,
+  "vocab": 128815,
+  "window": null,
+  "head_dim": 128,
+  "context": 128000,
+  "marks": [
+   "qknorm",
+   "gate",
+   "experts",
+   "shared",
+   "senses"
+  ],
+  "layer_types": {
+   "full_attention": 45
+  },
+  "said": 198
+ },
+ "inkling-2-small": {
+  "type": "inkling2",
+  "total": 594046172160,
+  "active": 19208420352,
+  "parts": {
+   "vocab": 1848190464,
+   "ffn": 86040576,
+   "attention": 4715601408,
+   "experts": 587068342272,
+   "other": 304128,
+   "senses": 327693312
+  },
+  "layers": 48,
+  "width": 4608,
+  "heads": 48,
+  "kv": 8,
+  "experts": 384,
+  "pick": 8,
+  "vocab": 201024,
+  "window": 1024,
+  "head_dim": 128,
+  "context": 1048576,
+  "marks": [
+   "conv",
+   "experts",
+   "senses"
+  ],
+  "layer_types": {
+   "hybrid_sliding": 40,
+   "hybrid": 8
+  },
+  "said": 594
+ },
+ "mamba2-7b": {
+  "type": "mamba2",
+  "total": 7285403648,
+  "active": 7285403648,
+  "parts": {
+   "vocab": 268435456,
+   "other": 266240,
+   "state": 7016701952
+  },
+  "layers": 64,
+  "width": 4096,
+  "heads": null,
+  "kv": null,
+  "experts": null,
+  "pick": null,
+  "vocab": 32768,
+  "window": null,
+  "head_dim": 64,
+  "context": null,
+  "marks": [
+   "mamba"
+  ],
+  "layer_types": {
+   "linear_attention": 64
+  },
+  "said": 7.3
+ },
+ "vit-b16": {
+  "type": "vit",
+  "total": 86389248,
+  "active": 86389248,
+  "parts": {
+   "vocab": 742656,
+   "attention": 28348416,
+   "other": 628992,
+   "ffn": 56669184
+  },
+  "layers": 12,
+  "width": 768,
+  "heads": 12,
+  "kv": null,
+  "experts": null,
+  "pick": null,
+  "vocab": null,
+  "window": null,
+  "head_dim": null,
+  "context": null,
+  "marks": [
+   "bias"
+  ],
+  "layer_types": {},
+  "said": 0.086
+ },
+ "dinov2-g": {
+  "type": "dinov2",
+  "total": 1134771200,
+  "active": 1134771200,
+  "parts": {
+   "vocab": 1302528,
+   "other": 371712,
+   "attention": 377733120,
+   "ffn": 755363840
+  },
+  "layers": 40,
+  "width": 1536,
+  "heads": 24,
+  "kv": null,
+  "experts": null,
+  "pick": null,
+  "vocab": null,
+  "window": null,
+  "head_dim": null,
+  "context": null,
+  "marks": [
+   "bias"
+  ],
+  "layer_types": {},
+  "said": 1.1
+ },
+ "pi0.5": {
+  "type": "pi05",
+  "total": 3353433872,
+  "active": 3353433872,
+  "parts": {
+   "attention": 311519232,
+   "ffn": 2040530944,
+   "other": 59932704,
+   "senses": 414803696,
+   "vocab": 526647296
+  },
+  "layers": null,
+  "width": null,
+  "heads": null,
+  "kv": null,
+  "experts": null,
+  "pick": null,
+  "vocab": null,
+  "window": null,
+  "head_dim": null,
+  "context": null,
+  "marks": [
+   "senses"
+  ],
+  "layer_types": {},
+  "said": 3.3
+ }
+}

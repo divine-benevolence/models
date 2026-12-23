@@ -1,0 +1,44 @@
+- { t: Parameter, a: [parameters], d: "One of the numbers that training sets. A model with 8 billion parameters has 8 billion of them.", u: /00_whats_in_the_box }
+- { t: Weights, a: [weight], d: "All the parameters of a model together, usually as a file you can download. In this guide, also how much a part contributes to the total.", u: /00_whats_in_the_box }
+- { t: Config, d: "The small file that lists a model’s sizes: layers, width, heads and so on. The instruction sheet of the kit.", u: /00_whats_in_the_box }
+- { t: Token, a: [tokens, word piece, word pieces], d: "A word or a piece of one. English averages about four tokens for three words.", u: /00_whats_in_the_box }
+- { t: Vocabulary, d: "All the tokens a model knows. Current kits have between 32,000 and 262,000.", u: /00_whats_in_the_box }
+- { t: Width, d: "How many numbers describe one token as it travels through the model. Called hidden_size in the config.", u: /00_whats_in_the_box }
+- { t: Layer, a: [layers], d: "One round of listening and thinking. A model is a stack of 16 to more than 100 nearly identical layers.", u: /big_picture }
+- { t: Attention, d: "The part in which a token looks at earlier tokens and takes information from the ones that matter.", u: /attention_parts }
+- { t: Head, a: [heads], d: "One of several attention units working side by side in a layer, each looking for something different.", u: /attention_parts }
+- { t: Query, a: [queries], d: "The list that says what a token is looking for.", u: /attention_parts }
+- { t: Key, a: [keys], d: "The list that says what a token has to offer. Queries are compared with keys.", u: /attention_parts }
+- { t: Value, d: "The list a token hands over when its key matches.", u: /attention_parts }
+- { t: KV cache, a: [notes], d: "The stored keys and values of all tokens so far. Called the notes in this guide. It grows with the text.", u: /attention_parts }
+- { t: GQA, a: [grouped-query attention, shared notes], d: "Several query heads read the same set of keys and values, which makes the cache smaller.", u: /attention_parts#sharing-notes }
+- { t: MQA, a: [multi-query attention], d: "All heads read one set of keys and values.", u: /attention_parts#sharing-notes }
+- { t: MLA, a: [multi-head latent attention, folded notes], d: "Only a short code is stored for each token. Keys and values are computed from it when needed.", u: /attention_parts#folding-notes }
+- { t: Sliding window, a: [window], d: "A limit on how far back a layer may look, for example 4,096 tokens.", u: /attention_parts#who-looks-at-whom }
+- { t: Sparse attention, a: [indexer, scout], d: "A cheap indexer scores earlier tokens, and attention reads only the best ones.", u: /attention_parts#who-looks-at-whom }
+- { t: Linear attention, a: [running summary, running summaries], d: "Attention rewritten so that a summary of fixed size is updated at each token, with no looking back.", u: /beyond_the_transformer }
+- { t: Gated DeltaNet, d: "A form of linear attention that erases the old entry under a key before writing the new one, and can also fade. Used in Qwen3-Next and later.", u: /beyond_the_transformer }
+- { t: State-space model, a: [state-space models, Mamba], d: "A layer that keeps a fixed-size state and updates it at every token. Mamba is the best-known kind.", u: /beyond_the_transformer }
+- { t: Feed-forward layer, a: [feed-forward layers, thinking layer, thinking layers, thinking part], d: "The part in which each token is processed alone: widened, bent and narrowed. Holds most of a dense model’s weight.", u: /00_whats_in_the_box#three-heavy-parts }
+- { t: SwiGLU, d: "A feed-forward layer with three weight sheets, in which one decides how much of another passes.", u: /00_whats_in_the_box#three-heavy-parts }
+- { t: Dense, d: "A model that uses all of its parameters for each token.", u: /expert_parts }
+- { t: Mixture of experts, a: [MoE, experts, expert], d: "Many feed-forward layers side by side, of which each token uses a few.", u: /expert_parts }
+- { t: Router, d: "The small part that scores the experts and picks some for each token.", u: /expert_parts }
+- { t: Shared expert, d: "An expert that processes every token, so that the others can specialise.", u: /expert_parts#one-that-always-works }
+- { t: Active parameters, a: [at work], d: "The parameters actually used for one token. They set the speed; the total sets the memory.", u: /expert_parts }
+- { t: Residual path, a: [spine], d: "The direct route through all layers. Each layer adds its change to it. Called the spine in this guide.", u: /frame_parts#the-spine }
+- { t: Hyper-connections, d: "Several residual lanes side by side, mixed at every layer.", u: /frame_parts#the-spine }
+- { t: Attention residuals, d: "Layers that choose which earlier layers to read, and do not simply take the sum of all.", u: /frame_parts#the-spine }
+- { t: RoPE, a: [rotary position embedding, rotary positions], d: "Queries and keys are turned by an angle that depends on their place, so that only distances matter when they are compared.", u: /frame_parts#positions }
+- { t: RMSNorm, d: "Scales a list of numbers to a standard size. Simpler than LayerNorm and just as good in practice.", u: /frame_parts#keeping-numbers-level }
+- { t: QK-norm, d: "Queries and keys are normalised before they are compared, which keeps training stable.", u: /frame_parts#keeping-numbers-level }
+- { t: Per-layer embeddings, a: [phrase book], d: "A large table with a small list for each token and layer. It is looked up, not multiplied, so it can stay in slow memory.", u: /04_Gemma#half-the-weight-in-a-drawer }
+- { t: Distillation, d: "Training a small model to imitate a larger one.", u: /06_small_kits }
+- { t: Fine-tuning, a: [fine-tuned], d: "Training a finished model a little more, for a special purpose.", u: /01_Qwen }
+- { t: Patch, a: [tile, tiles, patches], d: "A small square of a picture that is treated like a word.", u: /08_ViT }
+- { t: Encoder, d: "Here, the part that turns a picture or sound into lists of numbers for the language model.", u: /vision_language }
+- { t: Adapter, d: "A small part that translates the encoder’s lists into the form the language model expects.", u: /vision_language }
+- { t: VLA, a: [vision-language-action], d: "A model that sees, reads and answers with a movement.", u: /07_Alpamayo }
+- { t: Flow matching, d: "Learning how to push random noise, step by step, into something useful such as a path.", u: /07_Alpamayo }
+- { t: Diffusion, d: "Making something by cleaning up noise or filling blanks in several passes, and not from left to right.", u: /beyond_the_transformer }
+- { t: Softmax, d: "Turns scores into shares that add up to one, with most going to the highest.", u: /beyond_the_transformer }
